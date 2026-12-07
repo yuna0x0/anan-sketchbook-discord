@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.5.0] - 2026-12-08
 
 ### Added
 - Korean (ko) localization for all commands, messages, settings, and game data (character names, expressions, backgrounds). Korean character names follow the names used by fans, since the game has no official Korean release.
@@ -14,8 +14,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 - READMEs are organized around rendered example images, with one example per command; setup moved under a self-hosting section. The option tables and fine-tune key table were removed (type `help` in the fine-tune field for the reference).
-- The Korean labels for the Zoom X and Zoom Y background fit modes describe fitting to width and height.
-- README License sections no longer include the paragraph on versions released under the MIT License.
 
 ## [1.4.1] - 2026-12-08
 
@@ -98,6 +96,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Security
 - Uploaded images are validated and capped by size and resolution to prevent memory-exhaustion and decompression-bomb attacks. Limits are configurable via `MAX_IMAGE_UPLOAD_MB` and `MAX_IMAGE_PIXELS_MP`.
 
+[1.5.0]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.4.1...v1.5.0
 [1.4.1]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.3.1...v1.4.0
 [1.3.1]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.3.0...v1.3.1
