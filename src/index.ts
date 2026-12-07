@@ -8,6 +8,8 @@
  * - Generate images with text and/or images on Anan's sketchbook (/sketchbook)
  * - Generate in-game style dialogue images with characters (/dialogue)
  * - Manage bot settings for guild administrators (/settings)
+ * - Show the version, license, author, and source code link (/about)
+ * - Show donation links (/donate)
  */
 
 import {
@@ -127,6 +129,8 @@ client.once(Events.ClientReady, async (readyClient) => {
   console.log("  /sketchbook - Generate sketchbook images");
   console.log("  /dialogue   - Generate dialogue images");
   console.log("  /settings   - Manage bot settings (admin only)");
+  console.log("  /about      - Show version, license, and source code link");
+  console.log("  /donate     - Show donation links");
   console.log("----------------------------------------");
   if (analytics) {
     await analytics.init();
