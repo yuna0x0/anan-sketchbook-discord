@@ -4,7 +4,7 @@
 # ========================================
 # Stage 1: Build
 # ========================================
-FROM node:22-slim AS builder
+FROM node:24-slim AS builder
 
 # Enable corepack for pnpm
 RUN corepack enable
@@ -27,7 +27,7 @@ RUN pnpm build
 # ========================================
 # Stage 2: Production
 # ========================================
-FROM node:22-slim AS production
+FROM node:24-slim AS production
 
 # Install dependencies required for canvas and sharp
 RUN apt-get update && apt-get install -y \

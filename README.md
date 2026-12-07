@@ -13,7 +13,7 @@ A Discord bot for [Magical Girl Witch Trials (Manosaba)](https://store.steampowe
 ## Prerequisites
 
 - Node.js 22.13.0+
-- pnpm 11
+- pnpm 12
 
 ## Installation
 
