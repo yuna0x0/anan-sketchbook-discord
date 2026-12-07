@@ -38,9 +38,6 @@ docker-compose.yml
 docker-compose*.yml
 .dockerignore
 
-# TypeScript config (not needed in production)
-tsconfig.json
-
 # Test files
 test/
 *.test.ts
