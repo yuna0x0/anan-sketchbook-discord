@@ -44,3 +44,6 @@ test/
 *.spec.ts
 __tests__/
 coverage/
+
+# Agent notes
+agent/
