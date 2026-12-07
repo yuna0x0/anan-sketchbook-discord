@@ -4,20 +4,67 @@ English | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [�
 
 A Discord bot for [Magical Girl Witch Trials (Manosaba)](https://store.steampowered.com/app/3101040/Magical_Girl_Witch_Trials/) that generates sketchbook images and in-game style dialogue images.
 
-![Example image of the bot](assets/example.png)
+## Usage
 
-## Features
+### `/sketchbook`
 
-- **Sketchbook Command** (`/sketchbook`) - Generate sketchbook images with custom text, images, and 12 facial expressions
-- **Dialogue Command** (`/dialogue`) - Generate in-game style dialogue images with a choice of characters, expressions, and backgrounds
-- **Post-generation editing** - ✏️ Adjust, ✨ Effects, and 🗑️ Delete buttons on every generated image (see [Adjust & Effects](#adjust--effects-after-generation))
+Anan holds up a sketchbook with your text, an image, or both. `expression` picks one of 12 expressions. Unicode emoji and your server's custom emoji are drawn too.
 
-## Prerequisites
+```
+/sketchbook text:Don't write in my sketchbook expression:Angry
+```
+
+| Text | Custom emoji |
+| :---: | :---: |
+| ![Anan holding a sketchbook that reads "Don't write in my sketchbook"](docs/images/en/sketchbook.webp) | ![Anan smiling and holding a sketchbook with a custom emoji of a cat hugging a heart](docs/images/sketchbook-emoji.webp) |
+
+### `/dialogue`
+
+Pick a game, a character, and an expression, then type the line. `background` sets the scene, and `language` sets the language of the character's name (your Discord language by default).
+
+```
+/dialogue game:Magical Girl Witch Trials character:Sakuraba Ema expression:Joy text:Hey, hey, Hiro-chan! This bot can make lines for everyone! background:Cell Corridor
+```
+
+| Feature | Example |
+| --- | --- |
+| Characters, expressions, and backgrounds | ![Ema, smiling in the cell corridor: "Hey, hey, Hiro-chan! This bot can make lines for everyone!"](docs/images/en/dialogue-ema.webp)<br>![Hiro, annoyed in the cell corridor: "Ridiculous. Do not put words in my mouth."](docs/images/en/dialogue-hiro.webp) |
+| Text in `[ ]` or `【】` is highlighted in the character's color | ![Sherry in the parlor, with "the important words" highlighted in blue](docs/images/en/highlight.webp) |
+| Emoji are drawn inline | ![Noa in her cell, humming, with emoji drawn inline](docs/images/en/emoji.webp) |
+| Chinese and Japanese text, with character names in Japanese, Traditional Chinese, or Simplified Chinese | ![Ema's line in Traditional Chinese, with her name in Traditional Chinese](docs/images/zh-TW/dialogue-ema.webp)<br>![Ema's line in Simplified Chinese, with her name in Simplified Chinese](docs/images/zh-CN/dialogue-ema.webp) |
+
+### Editing a generated image
+
+Every image comes with three buttons. Adjust and Effects can be used by the person who ran the command, for 24 hours after their last edit or until the bot restarts.
+
+- **✏️ Adjust**: text, expression, font, and font size
+- **✨ Effects**: image filter (paper texture, halftone, dithering, heatmap), background, and a fine-tune field for brightness, hue, rotation, and more. Type `help` in the fine-tune field to see all options.
+- **🗑️ Delete**: deletes the image. Members with the Manage Messages permission can also use it.
+
+![A generated dialogue image in Discord, with the Adjust, Effects, and Delete buttons below it](docs/images/discord-message.webp)
+
+| Change | Result |
+| --- | --- |
+| ✏️ Adjust, font: Madoka Runes | ![Anan holding a sketchbook with "DO NOT DISTURB" written in Madoka Runes](docs/images/en/madoka-runes.webp) |
+| ✨ Effects, filter: Halftone | ![Sherry in front of a wall: "Hi-yah! ...Strange, this wall won't budge at all!"](docs/images/en/filter-none.webp)<br>![The same image with the halftone filter](docs/images/en/filter-halftone-dots.webp) |
+
+### Other options
+
+- `dm`: send the image to your DMs
+- `spoiler`: mark the image as a spoiler
+- `format`: WebP (default), PNG, or JPEG. PNG suits platforms with partial WebP support; Telegram, for example, shows WebP images as stickers.
+- `custom_background` (`/dialogue`): upload your own background
+
+`/about` shows the version, license, and source code link, `/donate` shows donation links, and `/settings` lets server admins manage the bot's settings.
+
+## Self-hosting
+
+### Prerequisites
 
 - Node.js 22.13.0+
 - pnpm 12
 
-## Installation
+### Installation
 
 ```bash
 git clone https://github.com/yuna0x0/anan-sketchbook-discord.git
@@ -33,7 +80,9 @@ DISCORD_TOKEN=your_discord_bot_token
 APPLICATION_ID=your_application_id
 ```
 
-## Usage
+Optional settings, such as the image upload limits (8 MB and 16 megapixels by default) and `SOURCE_CODE_URL`, are listed in `.env.example`.
+
+### Running
 
 Register commands with Discord:
 
@@ -52,9 +101,9 @@ pnpm build
 pnpm start
 ```
 
-## Docker
+### Docker
 
-### Using Docker Compose
+#### Using Docker Compose
 
 ```bash
 # Register commands
@@ -70,67 +119,7 @@ docker compose logs -f
 docker compose down
 ```
 
-## Commands
-
-### `/sketchbook`
-
-| Option | Required | Description |
-|--------|----------|-------------|
-| `text` | No* | Text to display |
-| `image` | No* | Image to paste |
-| `expression` | No | Facial expression (default: Normal, supports Random) |
-| `dm` | No | Send to DMs |
-| `spoiler` | No | Mark the image as a spoiler (default: false) |
-| `format` | No | Output image format: WebP (default), PNG, or JPEG |
-
-*At least one of `text` or `image` is required. Uploaded images are limited to 8 MB and 16 megapixels (configurable via `MAX_IMAGE_UPLOAD_MB` / `MAX_IMAGE_PIXELS_MP`).
-
-### `/dialogue`
-
-| Option | Required | Description |
-|--------|----------|-------------|
-| `game` | Yes | Game to use characters and backgrounds from |
-| `character` | Yes | Character to display (autocomplete, scoped to the selected game) |
-| `expression` | Yes | Expression ID (autocomplete, supports Random) |
-| `text` | Yes | Dialogue text |
-| `background` | No | Background image ID (autocomplete, scoped to the selected game) |
-| `custom_background` | No | Upload custom background |
-| `dm` | No | Send to DMs |
-| `language` | No | Character name language (auto-detects from Discord locale, fallback per game) |
-| `spoiler` | No | Mark the image as a spoiler (default: false) |
-| `format` | No | Output image format: WebP (default), PNG, or JPEG |
-
-The dialogue system supports multiple games: each game contributes its own characters, backgrounds, dialogue box layout, and localizations. See [docs/adding-a-game.md](docs/adding-a-game.md) for how to add a new game.
-
-### Adjust & Effects (after generation)
-
-Adjust and Effects are usable by the command invoker; Delete also works for members with the Manage Messages permission.
-
-- **✏️ Adjust** - text, expression, font, font size, plus text layout (sketchbook) or name language (dialogue)
-- **✨ Effects** - image filter (paper texture / halftone / dithering / heatmap, inspired by [Paper Shaders](https://github.com/paper-design/shaders)), overlay & wrapping toggles (sketchbook) or background fit, background ID & bracket highlighting (dialogue), and a fine-tune field
-- **🗑️** - delete the message
-
-The fine-tune field takes space-separated `key=value` pairs covering both image adjustments and per-filter settings, e.g. `brightness=1.2 hue=90 dot_size=12`. Type `help` in the field to get this reference inside Discord (the rest of the modal still applies). Default options are marked in the modals, and clearing a field resets it to the defaults:
-
-| Key | Range | Effect |
-|-----|-------|--------|
-| `brightness`, `contrast` | 0.1 to 3 | multiplier, 1 = unchanged |
-| `saturation` | 0 to 5 | 0 = grayscale, 1 = unchanged |
-| `hue` | -360 to 360 | hue rotation in degrees |
-| `alpha` | 0 to 1 | transparency |
-| `scale`, `scale_x`, `scale_y` | 0.1 to 2 | resize; per-axis keys stretch for meme effects |
-| `rotate` | -360 to 360 | rotation in degrees |
-| `blur` | 0.3 to 50 | gaussian blur |
-| `sharpen` | 0.5 to 10 | sharpen |
-| `tint` | RRGGBB or RRGGBBAA hex | color overlay, e.g. `tint=ff000066` for a red rage effect |
-| `dot_size`, `dot_angle` | 4 to 24, 0 to 90 | halftone dot grid and screen angle |
-| `px_size`, `color_steps` | 1 to 8, 2 to 8 | dithering pixel size and color levels |
-| `grain` | 0.1 to 3 | paper texture intensity |
-| `format` | `webp`, `png`, `jpg` | attachment file format (default `webp`; `jpg` has no transparency) |
-
-Numeric fine-tune options map to [sharp](https://sharp.pixelplumbing.com/) image operations. Submitting a modal re-renders the image in place. Editing sessions are kept in memory and expire after 24 hours of inactivity or on restart; the delete button works forever.
-
-Generated images are uploaded as WebP by default (much smaller than PNG at visually identical quality). If you plan to save and re-share an image on platforms with patchy WebP handling (Telegram renders WebP as stickers, for example), pick PNG via the `format` slash option or `format=png` in the fine-tune field.
+To add another game to `/dialogue`, see [docs/adding-a-game.md](docs/adding-a-game.md).
 
 ## Localization
 

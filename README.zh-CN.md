@@ -1,4 +1,6 @@
-# Natsume Anan Sketchbook (Manosaba Discord Bot)
+# 夏目安安素描本：《魔法少女的魔女审判》Discord 机器人
+
+**Natsume Anan Sketchbook** (Manosaba Discord Bot)
 
 [English](README.md) | [繁體中文](README.zh-TW.md) | 简体中文 | [日本語](README.ja.md)
 
@@ -6,20 +8,67 @@
 
 > 本文档译自英文版 [README.md](README.md)，内容如有出入，以英文版为准。
 
-![机器人示例图片](assets/example.png)
+## 使用方法
 
-## 功能
+### `/sketchbook`
 
-- **素描本命令**（`/sketchbook`）：以自定义文字、图片与 12 种表情生成素描本图片
-- **对话命令**（`/dialogue`）：生成游戏风格的对话图片，可选择角色、表情与背景
-- **生成后编辑**：每张生成的图片都附有 ✏️ 调整、✨ 效果与 🗑️ 删除按钮（见[生成后的调整与效果](#生成后的调整与效果)）
+安安会举起写上你的文字或贴上图片的素描本。`expression` 可从 12 种表情中选择。Unicode 表情与服务器的自定义表情也会一并绘制。
 
-## 环境要求
+```
+/sketchbook text:吾辈的素描本不准乱写 expression:生气
+```
+
+| 文字 | 自定义表情 |
+| :---: | :---: |
+| ![安安拿着写有“吾辈的素描本不准乱写”的素描本](docs/images/zh-CN/sketchbook.webp) | ![安安微笑着拿着画有抱着爱心的猫咪自定义表情的素描本](docs/images/sketchbook-emoji.webp) |
+
+### `/dialogue`
+
+选择游戏、角色与表情，再输入台词。`background` 可指定背景，`language` 可指定角色名字的语言（默认根据 Discord 语言设置）。
+
+```
+/dialogue game:魔法少女的魔女审判 character:樱羽艾玛 expression:喜悦 text:呐呐，希罗！听说用这个机器人，可以给大家做台词哦！ background:牢房走廊
+```
+
+| 功能 | 示例 |
+| --- | --- |
+| 角色、表情与背景 | ![艾玛在牢房走廊露出笑容：“呐呐，希罗！听说用这个机器人，可以给大家做台词哦！”](docs/images/zh-CN/dialogue-ema.webp)<br>![希罗在牢房走廊面露不悦：“无聊。别擅自替我编台词。”](docs/images/zh-CN/dialogue-hiro.webp) |
+| 用 `[ ]` 或 `【】` 括起的文字会以角色代表色突出显示 | ![雪莉在会客厅，“重要的字词”以蓝色突出显示](docs/images/zh-CN/highlight.webp) |
+| 表情直接绘制在文字中 | ![诺亚在牢房里哼着歌，表情直接绘制在文字中](docs/images/zh-CN/emoji.webp) |
+| 日文文字，以及日文与繁体中文的角色名字 | ![日文的艾玛台词与名字](docs/images/ja/dialogue-ema.webp)<br>![繁体中文的艾玛台词与名字](docs/images/zh-TW/dialogue-ema.webp) |
+
+### 生成后编辑
+
+每张生成的图片都附有三个按钮。调整与效果仅限执行命令的用户操作，可在最后一次编辑后 24 小时内、或机器人重启前使用。
+
+- **✏️ 调整**：文字、表情、字体与字体大小
+- **✨ 效果**：图片滤镜（纸张纹理、半色调网点、抖动、热力图）、背景，以及可调整亮度、色相、旋转等的微调字段。在微调字段中输入 `help` 即可查看所有选项。
+- **🗑️ 删除**：删除图片。拥有“管理消息”权限的成员也可使用。
+
+![Discord 中的对话图片，下方为调整、效果与删除按钮](docs/images/discord-message.webp)
+
+| 更改 | 结果 |
+| --- | --- |
+| ✏️ 调整，字体：魔女文字（符文） | ![安安拿着用魔女文字写有“DO NOT DISTURB”的素描本](docs/images/zh-CN/madoka-runes.webp) |
+| ✨ 效果，滤镜：半色调网点 | ![雪莉在围墙前：“嘿呀！……奇怪，这道墙纹丝不动耶！”](docs/images/zh-CN/filter-none.webp)<br>![同一张图片应用半色调网点滤镜](docs/images/zh-CN/filter-halftone-dots.webp) |
+
+### 其他选项
+
+- `dm`：将图片发送到你的私信
+- `spoiler`：将图片标记为剧透
+- `format`：WebP（默认）、PNG 或 JPEG。在对 WebP 支持不完整的平台上建议使用 PNG（例如 Telegram 会将 WebP 显示为贴纸）。
+- `custom_background`（`/dialogue`）：上传自定义背景
+
+`/about` 显示版本、许可证与源代码链接，`/donate` 显示赞助链接，`/settings` 供服务器管理员管理机器人设置。
+
+## 自行部署
+
+### 环境要求
 
 - Node.js 22.13.0+
 - pnpm 12
 
-## 安装
+### 安装
 
 ```bash
 git clone https://github.com/yuna0x0/anan-sketchbook-discord.git
@@ -35,7 +84,9 @@ DISCORD_TOKEN=your_discord_bot_token
 APPLICATION_ID=your_application_id
 ```
 
-## 使用方法
+图片上传限制（默认为 8 MB 与 1600 万像素）、`SOURCE_CODE_URL` 等可选设置列于 `.env.example`。
+
+### 运行
 
 向 Discord 注册命令：
 
@@ -54,9 +105,9 @@ pnpm build
 pnpm start
 ```
 
-## Docker
+### Docker
 
-### 使用 Docker Compose
+#### 使用 Docker Compose
 
 ```bash
 # 注册命令
@@ -72,67 +123,7 @@ docker compose logs -f
 docker compose down
 ```
 
-## 命令
-
-### `/sketchbook`
-
-| 选项 | 必填 | 说明 |
-|------|------|------|
-| `text` | 否* | 要显示的文字 |
-| `image` | 否* | 要贴上的图片 |
-| `expression` | 否 | 表情（默认：Normal，支持 Random） |
-| `dm` | 否 | 发送到私信 |
-| `spoiler` | 否 | 将图片标记为剧透（默认：false） |
-| `format` | 否 | 输出图片格式：WebP（默认）、PNG 或 JPEG |
-
-\*`text` 与 `image` 至少需提供一项。上传的图片上限为 8 MB 与 1600 万像素（可通过 `MAX_IMAGE_UPLOAD_MB` / `MAX_IMAGE_PIXELS_MP` 配置）。
-
-### `/dialogue`
-
-| 选项 | 必填 | 说明 |
-|------|------|------|
-| `game` | 是 | 角色与背景所属的游戏 |
-| `character` | 是 | 要显示的角色（自动补全，范围限于所选游戏） |
-| `expression` | 是 | 表情 ID（自动补全，支持 Random） |
-| `text` | 是 | 对话文字 |
-| `background` | 否 | 背景图片 ID（自动补全，范围限于所选游戏） |
-| `custom_background` | 否 | 上传自定义背景 |
-| `dm` | 否 | 发送到私信 |
-| `language` | 否 | 角色名称语言（根据 Discord 语言设置自动检测，各游戏有各自的后备语言） |
-| `spoiler` | 否 | 将图片标记为剧透（默认：false） |
-| `format` | 否 | 输出图片格式：WebP（默认）、PNG 或 JPEG |
-
-对话系统支持多款游戏：每款游戏提供各自的角色、背景、对话框布局与本地化内容。添加新游戏的方法请见 [docs/adding-a-game.md](docs/adding-a-game.md)（英文）。
-
-### 生成后的调整与效果
-
-调整与效果仅限执行命令的用户操作；删除也可由拥有“管理消息”权限的成员操作。
-
-- **✏️ 调整**：文字、表情、字体、字体大小，以及文字排版（素描本）或名字语言（对话）
-- **✨ 效果**：图片滤镜（纸张纹理／半色调网点／抖动／热力图，灵感来自 [Paper Shaders](https://github.com/paper-design/shaders)）、叠加效果与换行开关（素描本）或背景适应模式、背景 ID 与强调括号内文字（对话），以及微调字段
-- **🗑️**：删除消息
-
-微调字段接受以空格分隔的 `key=value` 组合，涵盖图片调整与各滤镜的设置，例如 `brightness=1.2 hue=90 dot_size=12`。在字段中输入 `help` 即可在 Discord 内查看此说明（表单的其他字段仍会生效）。表单中会标示默认选项，清空字段即可恢复默认值：
-
-| 键 | 范围 | 效果 |
-|----|------|------|
-| `brightness`、`contrast` | 0.1 至 3 | 倍率，1 为不变 |
-| `saturation` | 0 至 5 | 0 为灰度，1 为不变 |
-| `hue` | -360 至 360 | 色相旋转角度 |
-| `alpha` | 0 至 1 | 透明度 |
-| `scale`、`scale_x`、`scale_y` | 0.1 至 2 | 缩放；分轴的键可拉伸图片做出梗图效果 |
-| `rotate` | -360 至 360 | 旋转角度 |
-| `blur` | 0.3 至 50 | 高斯模糊 |
-| `sharpen` | 0.5 至 10 | 锐化 |
-| `tint` | RRGGBB 或 RRGGBBAA 十六进制 | 颜色叠加，例如 `tint=ff000066` 可做出红色暴怒效果 |
-| `dot_size`、`dot_angle` | 4 至 24、0 至 90 | 半色调网点大小与网屏角度 |
-| `px_size`、`color_steps` | 1 至 8、2 至 8 | 抖动的像素大小与色阶数 |
-| `grain` | 0.1 至 3 | 纸张纹理强度 |
-| `format` | `webp`、`png`、`jpg` | 附件文件格式（默认 `webp`；`jpg` 不支持透明） |
-
-数值型的微调选项对应 [sharp](https://sharp.pixelplumbing.com/) 的图片操作。提交表单后，图片会在原消息中重新渲染。编辑会话保存在内存中，闲置 24 小时或机器人重启后即失效；删除按钮则永久有效。
-
-生成的图片默认以 WebP 上传（文件比 PNG 小得多，视觉质量相同）。若打算保存图片并转发到对 WebP 支持不完整的平台（例如 Telegram 会将 WebP 显示为贴纸），请通过 `format` 命令选项或微调字段中的 `format=png` 选择 PNG。
+如何为 `/dialogue` 添加游戏，请参阅 [docs/adding-a-game.md](docs/adding-a-game.md)（英文）。
 
 ## 本地化
 

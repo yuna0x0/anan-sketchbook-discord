@@ -15,8 +15,7 @@
  * compositing output. A source PNG is only deleted when its WebP
  * counterpart passed verification.
  *
- * Excluded: assets/fonts (not images) and assets/example.png (README
- * screenshot, not a render asset).
+ * Excluded: assets/fonts (not images).
  */
 
 import { readdir, rm, stat } from "fs/promises";
