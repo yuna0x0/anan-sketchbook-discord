@@ -1,5 +1,7 @@
 # Natsume Anan Sketchbook (Manosaba Discord Bot)
 
+English | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 A Discord bot for [Magical Girl Witch Trials (Manosaba)](https://store.steampowered.com/app/3101040/Magical_Girl_Witch_Trials/) that generates sketchbook images and in-game style dialogue images.
 
 ![Example image of the bot](assets/example.png)
