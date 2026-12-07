@@ -2,7 +2,7 @@
 
 **Natsume Anan Sketchbook** (Manosaba Discord Bot)
 
-[English](README.md) | 繁體中文 | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+[English](README.md) | 繁體中文 | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 為[《魔法少女的魔女審判》（Manosaba）](https://store.steampowered.com/app/3101040/Magical_Girl_Witch_Trials/)製作的 Discord 機器人，可生成素描本圖片與遊戲風格的對話圖片。
 
@@ -35,7 +35,7 @@
 | 角色、表情與背景 | ![艾瑪在牢房走廊露出笑容：「吶吶，希羅！聽說用這個機器人，可以幫大家做台詞喔！」](docs/images/zh-TW/dialogue-ema.webp)<br>![希羅在牢房走廊面露不悅：「無聊。別擅自替我編台詞。」](docs/images/zh-TW/dialogue-hiro.webp) |
 | 以 `[ ]` 或 `【】` 括起的文字會以角色代表色強調 | ![雪莉在會客廳，「重要的字詞」以藍色強調](docs/images/zh-TW/highlight.webp) |
 | 表情符號直接繪製在文字中 | ![諾亞在牢房裡哼著歌，表情符號直接繪製在文字中](docs/images/zh-TW/emoji.webp) |
-| 日文文字，以及日文與簡體中文的角色名字 | ![日文的艾瑪台詞與名字](docs/images/ja/dialogue-ema.webp)<br>![簡體中文的艾瑪台詞與名字](docs/images/zh-CN/dialogue-ema.webp) |
+| 日文與韓文文字，以及日文、簡體中文與韓文的角色名字 | ![日文的艾瑪台詞與名字](docs/images/ja/dialogue-ema.webp)<br>![簡體中文的艾瑪台詞與名字](docs/images/zh-CN/dialogue-ema.webp)<br>![韓文的艾瑪台詞與名字](docs/images/ko/dialogue-ema.webp) |
 
 ### 生成後編輯
 
@@ -127,7 +127,7 @@ docker compose down
 
 ## 在地化
 
-支援英文、繁體中文（zh-TW）、簡體中文（zh-CN）與日文（ja）。
+支援英文、繁體中文（zh-TW）、簡體中文（zh-CN）、日文（ja）與韓文（ko）。遊戲尚未推出官方韓文版，韓文角色名稱採用玩家社群常用的譯名。
 
 ## 授權條款
 
@@ -136,8 +136,6 @@ Copyright (C) 2026 yuna0x0
 本程式為自由軟體：您可以依據自由軟體基金會發布的 GNU Affero 通用公共授權條款第 3 版，或（依您的選擇）任何更新版本，重新散布及／或修改本程式。完整條文請見 [LICENSE](LICENSE)。
 
 若您運行修改過的機器人，AGPL 要求您向使用者提供其原始碼。`/about` 指令會連結到原始碼；請在 `.env` 中將 `SOURCE_CODE_URL` 設為存放您版本的儲存庫。
-
-v1.3.1 及更早的版本以 MIT 授權條款發布，這些版本的副本仍可依 MIT 授權條款使用。
 
 角色設計、立繪與遊戲相關素材為 Re,AER LLC./Acacia（《魔法少女的魔女審判》／Manosaba）所有，不受 AGPL 涵蓋。`assets/fonts/` 中附帶的字體為第三方作品，依其各自的授權條款散布，亦不受 AGPL 涵蓋。本機器人為粉絲自製專案，與 Re,AER LLC./Acacia 無關，亦未獲其認可。
 

@@ -21,6 +21,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseTW]: "圖片已發送到你的私訊！",
     [Locale.ChineseCN]: "图片已发送到你的私信！",
     [Locale.Japanese]: "画像をDMに送信しました！",
+    [Locale.Korean]: "이미지를 DM으로 보냈어요!",
   } as LocaleRecord,
   // Error messages
   dmFailed: {
@@ -34,6 +35,8 @@ export const RESPONSE_MESSAGES = {
       "无法发送私信。请确保你的私信已开启，或尝试不使用私信选项。",
     [Locale.Japanese]:
       "DMの送信に失敗しました。DMが開放されているか確認するか、DMオプションなしでお試しください。",
+    [Locale.Korean]:
+      "DM을 보내지 못했어요. DM이 열려 있는지 확인하거나 DM 옵션 없이 다시 시도해 주세요.",
   } as LocaleRecord,
   imageNotSupported: {
     [Locale.EnglishUS]:
@@ -46,6 +49,8 @@ export const RESPONSE_MESSAGES = {
       "附加的文件必须是图片（PNG、JPEG、GIF、BMP、WebP、TIFF 或 AVIF）。",
     [Locale.Japanese]:
       "添付ファイルは画像である必要があります（PNG、JPEG、GIF、BMP、WebP、TIFF、またはAVIF）。",
+    [Locale.Korean]:
+      "첨부 파일은 이미지(PNG, JPEG, GIF, BMP, WebP, TIFF, AVIF)여야 해요.",
   } as LocaleRecord,
   imageFetchFailed: {
     [Locale.EnglishUS]: "Failed to fetch the attached image. Please try again.",
@@ -53,6 +58,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseTW]: "無法取得附加的圖片。請重試。",
     [Locale.ChineseCN]: "无法获取附加的图片。请重试。",
     [Locale.Japanese]: "添付画像の取得に失敗しました。もう一度お試しください。",
+    [Locale.Korean]: "첨부한 이미지를 가져오지 못했어요. 다시 시도해 주세요.",
   } as LocaleRecord,
   imageTooLarge: {
     [Locale.EnglishUS]:
@@ -62,6 +68,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseTW]: "圖片太大。請使用小於 8 MB 的圖片。",
     [Locale.ChineseCN]: "图片太大。请使用小于 8 MB 的图片。",
     [Locale.Japanese]: "画像が大きすぎます。8 MB 未満の画像をご使用ください。",
+    [Locale.Korean]: "이미지가 너무 커요. 8 MB 미만의 이미지를 사용해 주세요.",
   } as LocaleRecord,
   imageTooManyPixels: {
     [Locale.EnglishUS]:
@@ -72,6 +79,8 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "图片分辨率过高。请使用低于 1600 万像素的图片。",
     [Locale.Japanese]:
       "画像の解像度が高すぎます。1600万画素未満の画像をご使用ください。",
+    [Locale.Korean]:
+      "이미지 해상도가 너무 높아요. 16메가픽셀 미만의 이미지를 사용해 주세요.",
   } as LocaleRecord,
   genericError: {
     [Locale.EnglishUS]:
@@ -82,6 +91,8 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "生成图片时发生错误。请稍后再试。",
     [Locale.Japanese]:
       "画像の生成中にエラーが発生しました。後でもう一度お試しください。",
+    [Locale.Korean]:
+      "이미지를 생성하는 중 오류가 발생했어요. 잠시 후 다시 시도해 주세요.",
   } as LocaleRecord,
   renderTimeout: {
     [Locale.EnglishUS]:
@@ -92,6 +103,8 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "图片生成超时，请再试一次。",
     [Locale.Japanese]:
       "画像の生成に時間がかかりすぎました。もう一度お試しください。",
+    [Locale.Korean]:
+      "이미지 생성에 시간이 너무 오래 걸렸어요. 다시 시도해 주세요.",
   } as LocaleRecord,
   generating: {
     [Locale.EnglishUS]: "⏳ Generating image…",
@@ -99,6 +112,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseTW]: "⏳ 圖片生成中…",
     [Locale.ChineseCN]: "⏳ 图片生成中…",
     [Locale.Japanese]: "⏳ 画像を生成中…",
+    [Locale.Korean]: "⏳ 이미지를 생성하고 있어요…",
   } as LocaleRecord,
   actionDenied: {
     [Locale.EnglishUS]:
@@ -109,6 +123,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "只有使用指令的人才能使用此按钮。",
     [Locale.Japanese]:
       "コマンドを使用した本人のみがこのボタンを使用できます。",
+    [Locale.Korean]: "명령어를 사용한 사람만 이 버튼을 사용할 수 있어요.",
   } as LocaleRecord,
   sessionExpired: {
     [Locale.EnglishUS]:
@@ -119,6 +134,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "此编辑会话已过期，请重新运行指令。",
     [Locale.Japanese]:
       "この編集セッションは期限切れです。もう一度コマンドを実行してください。",
+    [Locale.Korean]: "이 편집 세션이 만료됐어요. 명령어를 다시 실행해 주세요.",
   } as LocaleRecord,
   deleteDenied: {
     [Locale.EnglishUS]:
@@ -131,6 +147,8 @@ export const RESPONSE_MESSAGES = {
       "只有使用指令的人或拥有「管理消息」权限的成员才能删除此消息。",
     [Locale.Japanese]:
       "コマンドを使用した本人、または「メッセージの管理」権限を持つメンバーのみがこのメッセージを削除できます。",
+    [Locale.Korean]:
+      "명령어를 사용한 사람이나 메시지 관리 권한이 있는 멤버만 이 메시지를 삭제할 수 있어요.",
   } as LocaleRecord,
   deleteFailed: {
     [Locale.EnglishUS]: "Failed to delete the message. Please try again later.",
@@ -139,6 +157,7 @@ export const RESPONSE_MESSAGES = {
     [Locale.ChineseCN]: "无法删除消息。请稍后再试。",
     [Locale.Japanese]:
       "メッセージの削除に失敗しました。後でもう一度お試しください。",
+    [Locale.Korean]: "메시지를 삭제하지 못했어요. 잠시 후 다시 시도해 주세요.",
   } as LocaleRecord,
   missingPermissions: {
     [Locale.EnglishUS]:
@@ -151,6 +170,8 @@ export const RESPONSE_MESSAGES = {
       "机器人没有在此频道发送文件的权限。以下是以仅限你可见的消息发送的图片。",
     [Locale.Japanese]:
       "このチャンネルでファイルを送信する権限がありません。あなただけに見えるメッセージとして画像を送信します。",
+    [Locale.Korean]:
+      "봇에게 이 채널에서 파일을 보낼 권한이 없어요. 대신 나에게만 보이는 메시지로 이미지를 보내 드려요.",
   } as LocaleRecord,
 } as const;
 
@@ -180,6 +201,8 @@ export const IMAGE_FORMAT_ERROR_MESSAGES = {
     "不支持的图片格式。请使用 PNG、JPEG、GIF、BMP、WebP、TIFF 或 AVIF。",
   [Locale.Japanese]:
     "サポートされていない画像形式です。PNG、JPEG、GIF、BMP、WebP、TIFF、またはAVIFをご使用ください。",
+  [Locale.Korean]:
+    "지원하지 않는 이미지 형식이에요. PNG, JPEG, GIF, BMP, WebP, TIFF 또는 AVIF를 사용해 주세요.",
 } as LocaleRecord;
 
 /**

@@ -18,6 +18,7 @@ export const ALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "左",
     [Locale.ChineseCN]: "左",
     [Locale.Japanese]: "左",
+    [Locale.Korean]: "왼쪽",
   },
   center: {
     [Locale.EnglishUS]: "Center",
@@ -25,6 +26,7 @@ export const ALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "中",
     [Locale.ChineseCN]: "中",
     [Locale.Japanese]: "中央",
+    [Locale.Korean]: "가운데",
   },
   right: {
     [Locale.EnglishUS]: "Right",
@@ -32,6 +34,7 @@ export const ALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "右",
     [Locale.ChineseCN]: "右",
     [Locale.Japanese]: "右",
+    [Locale.Korean]: "오른쪽",
   },
 };
 
@@ -46,6 +49,7 @@ export const VALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "上",
     [Locale.ChineseCN]: "上",
     [Locale.Japanese]: "上",
+    [Locale.Korean]: "위",
   },
   middle: {
     [Locale.EnglishUS]: "Middle",
@@ -53,6 +57,7 @@ export const VALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "中",
     [Locale.ChineseCN]: "中",
     [Locale.Japanese]: "中央",
+    [Locale.Korean]: "가운데",
   },
   bottom: {
     [Locale.EnglishUS]: "Bottom",
@@ -60,5 +65,6 @@ export const VALIGN_CHOICE_LOCALIZATIONS: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "下",
     [Locale.ChineseCN]: "下",
     [Locale.Japanese]: "下",
+    [Locale.Korean]: "아래",
   },
 };

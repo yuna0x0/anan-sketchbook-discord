@@ -54,11 +54,17 @@ export const MANOSABA: GameDefinition = {
       [Locale.Japanese]: "tsukuMinPr6N",
       [Locale.ChineseCN]: "notoSerifSCSemiBold",
       [Locale.ChineseTW]: "notoSerifTCSemiBold",
+      [Locale.Korean]: "notoSerifKRSemiBold",
     },
     nameFallbackFont: "tsukuMinPr6N",
   },
   overlayFilename: "overlay.webp",
-  supportedNameLocales: [Locale.Japanese, Locale.ChineseTW, Locale.ChineseCN],
+  supportedNameLocales: [
+    Locale.Japanese,
+    Locale.ChineseTW,
+    Locale.ChineseCN,
+    Locale.Korean,
+  ],
   fallbackNameLocale: Locale.Japanese,
   localizations: {
     gameName: MANOSABA_GAME_NAME,

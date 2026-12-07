@@ -103,6 +103,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "사",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 253, g: 145, b: 175 },
+          fontSize: 186,
+        },
+        {
+          text: "쿠라바",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "에",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "마",
+          position: { x: 1368, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   hiro: {
@@ -195,6 +221,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "니",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 239, g: 79, b: 84 },
+          fontSize: 186,
+        },
+        {
+          text: "카이도",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "히",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "로",
+          position: { x: 1368, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   sherry: {
@@ -266,6 +318,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "リー",
           position: { x: 1223, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "타",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 137, g: 177, b: 251 },
+          fontSize: 186,
+        },
+        {
+          text: "치바나",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "셰",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "리",
+          position: { x: 1368, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },
@@ -357,6 +435,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "ナ",
           position: { x: 1320, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "토",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 169, g: 199, b: 30 },
+          fontSize: 186,
+        },
+        {
+          text: "노",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "한",
+          position: { x: 1048, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "나",
+          position: { x: 1190, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },
@@ -456,6 +560,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "나",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 159, g: 145, b: 251 },
+          fontSize: 186,
+        },
+        {
+          text: "츠메",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "안",
+          position: { x: 1137, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "안",
+          position: { x: 1279, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   yuki: {
@@ -541,6 +671,32 @@ export const MANOSABA_CHARACTERS = {
           position: { x: 1053, y: 117 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 147,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "츠",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 195, g: 209, b: 231 },
+          fontSize: 186,
+        },
+        {
+          text: "키시로",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "유",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "키",
+          position: { x: 1368, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
         },
       ],
     },
@@ -635,6 +791,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "히",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 227, g: 185, b: 175 },
+          fontSize: 186,
+        },
+        {
+          text: "카미",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "메",
+          position: { x: 1137, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "루루",
+          position: { x: 1279, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   noa: {
@@ -723,6 +905,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "ア",
           position: { x: 1280, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "죠",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 104, g: 223, b: 231 },
+          fontSize: 186,
+        },
+        {
+          text: "가사키",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "노",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "아",
+          position: { x: 1368, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },
@@ -820,6 +1028,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "하",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 253, g: 177, b: 88 },
+          fontSize: 186,
+        },
+        {
+          text: "스미",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "레",
+          position: { x: 1137, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "이아",
+          position: { x: 1279, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   miria: {
@@ -906,6 +1140,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "ア",
           position: { x: 1320, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "사",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 235, g: 207, b: 139 },
+          fontSize: 186,
+        },
+        {
+          text: "에키",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "미",
+          position: { x: 1137, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "리아",
+          position: { x: 1279, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },
@@ -1001,6 +1261,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "쿠",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 131, g: 143, b: 147 },
+          fontSize: 186,
+        },
+        {
+          text: "로베",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "나",
+          position: { x: 1137, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "노카",
+          position: { x: 1279, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   margo: {
@@ -1088,6 +1374,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "ゴ",
           position: { x: 1340, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "호",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 185, g: 124, b: 235 },
+          fontSize: 186,
+        },
+        {
+          text: "쇼",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "마",
+          position: { x: 1048, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "고",
+          position: { x: 1190, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },
@@ -1184,6 +1496,32 @@ export const MANOSABA_CHARACTERS = {
           fontSize: 92,
         },
       ],
+      [Locale.Korean]: [
+        {
+          text: "시",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 235, g: 75, b: 60 },
+          fontSize: 186,
+        },
+        {
+          text: "토",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "아",
+          position: { x: 1048, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "리사",
+          position: { x: 1190, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
     },
   },
   coco: {
@@ -1271,6 +1609,32 @@ export const MANOSABA_CHARACTERS = {
         {
           text: "コ",
           position: { x: 1186, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+      ],
+      [Locale.Korean]: [
+        {
+          text: "사",
+          position: { x: 759, y: 73 },
+          fontColor: { r: 251, g: 114, b: 78 },
+          fontSize: 186,
+        },
+        {
+          text: "와타리",
+          position: { x: 939, y: 175 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 92,
+        },
+        {
+          text: "코",
+          position: { x: 1226, y: 117 },
+          fontColor: { r: 255, g: 255, b: 255 },
+          fontSize: 147,
+        },
+        {
+          text: "코",
+          position: { x: 1368, y: 175 },
           fontColor: { r: 255, g: 255, b: 255 },
           fontSize: 92,
         },

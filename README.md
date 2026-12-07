@@ -1,6 +1,6 @@
 # Natsume Anan Sketchbook (Manosaba Discord Bot)
 
-English | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+English | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 A Discord bot for [Magical Girl Witch Trials (Manosaba)](https://store.steampowered.com/app/3101040/Magical_Girl_Witch_Trials/) that generates sketchbook images and in-game style dialogue images.
 
@@ -31,7 +31,7 @@ Pick a game, a character, and an expression, then type the line. `background` se
 | Characters, expressions, and backgrounds | ![Ema, smiling in the cell corridor: "Hey, hey, Hiro-chan! This bot can make lines for everyone!"](docs/images/en/dialogue-ema.webp)<br>![Hiro, annoyed in the cell corridor: "Ridiculous. Do not put words in my mouth."](docs/images/en/dialogue-hiro.webp) |
 | Text in `[ ]` or `【】` is highlighted in the character's color | ![Sherry in the parlor, with "the important words" highlighted in blue](docs/images/en/highlight.webp) |
 | Emoji are drawn inline | ![Noa in her cell, humming, with emoji drawn inline](docs/images/en/emoji.webp) |
-| Chinese and Japanese text, with character names in Japanese, Traditional Chinese, or Simplified Chinese | ![Ema's line in Traditional Chinese, with her name in Traditional Chinese](docs/images/zh-TW/dialogue-ema.webp)<br>![Ema's line in Simplified Chinese, with her name in Simplified Chinese](docs/images/zh-CN/dialogue-ema.webp) |
+| Chinese, Japanese, and Korean text, with character names in Japanese, Traditional Chinese, Simplified Chinese, or Korean | ![Ema's line in Traditional Chinese, with her name in Traditional Chinese](docs/images/zh-TW/dialogue-ema.webp)<br>![Ema's line in Simplified Chinese, with her name in Simplified Chinese](docs/images/zh-CN/dialogue-ema.webp)<br>![Ema's line in Korean, with her name in Korean](docs/images/ko/dialogue-ema.webp) |
 
 ### Editing a generated image
 
@@ -123,7 +123,7 @@ To add another game to `/dialogue`, see [docs/adding-a-game.md](docs/adding-a-ga
 
 ## Localization
 
-Supports English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), and Japanese (ja).
+Supports English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Japanese (ja), and Korean (ko). The game has no official Korean release yet, so Korean character names follow the names used by fans.
 
 ## License
 
@@ -132,8 +132,6 @@ Copyright (C) 2026 yuna0x0
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE) for the full text.
 
 If you run a modified version of the bot, the AGPL requires you to offer its source code to the people who use it. The `/about` command links to the source; set `SOURCE_CODE_URL` in `.env` to the repository holding your version.
-
-Versions up to and including v1.3.1 were released under the MIT License. Copies of those versions remain available under the MIT License.
 
 Character designs, sprites, and game-related assets are the property of Re,AER LLC./Acacia (Magical Girl Witch Trials / Manosaba) and are not covered by the AGPL. The bundled fonts in `assets/fonts/` are third-party works distributed under their own licenses and are not covered by the AGPL either. This Bot is a fan-made project and is not affiliated with or endorsed by Re,AER LLC./Acacia.
 

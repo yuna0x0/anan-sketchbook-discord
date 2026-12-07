@@ -15,6 +15,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "憤怒",
     [Locale.ChineseCN]: "愤怒",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   ema_expression_2: {
     [Locale.EnglishUS]: "Calm",
@@ -22,6 +23,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   ema_expression_3: {
     [Locale.EnglishUS]: "Displeased",
@@ -29,6 +31,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅",
     [Locale.ChineseCN]: "不悦",
     [Locale.Japanese]: "不機嫌",
+    [Locale.Korean]: "언짢음",
   },
   ema_expression_4: {
     [Locale.EnglishUS]: "Shy",
@@ -36,6 +39,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   ema_expression_5: {
     [Locale.EnglishUS]: "Confused",
@@ -43,6 +47,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "困惑",
     [Locale.ChineseCN]: "困惑",
     [Locale.Japanese]: "困惑",
+    [Locale.Korean]: "당황",
   },
   ema_expression_6: {
     [Locale.EnglishUS]: "Joy",
@@ -50,6 +55,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   ema_expression_7: {
     [Locale.EnglishUS]: "Surprised",
@@ -57,6 +63,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   ema_expression_8: {
     [Locale.EnglishUS]: "Shy (hand raised)",
@@ -64,6 +71,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞（舉起手）",
     [Locale.ChineseCN]: "害羞（举起手）",
     [Locale.Japanese]: "照れ（手を上げ）",
+    [Locale.Korean]: "부끄러움 (손 듦)",
   },
   // Hiro expressions (6 total)
   hiro_expression_1: {
@@ -72,6 +80,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   hiro_expression_2: {
     [Locale.EnglishUS]: "Shy",
@@ -79,6 +88,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   hiro_expression_3: {
     [Locale.EnglishUS]: "Worried",
@@ -86,6 +96,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "擔憂",
     [Locale.ChineseCN]: "担忧",
     [Locale.Japanese]: "心配",
+    [Locale.Korean]: "걱정",
   },
   hiro_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -93,6 +104,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   hiro_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -100,6 +112,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   hiro_expression_6: {
     [Locale.EnglishUS]: "Angry",
@@ -107,6 +120,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "憤怒",
     [Locale.ChineseCN]: "愤怒",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   // Sherry expressions (7 total)
   sherry_expression_1: {
@@ -115,6 +129,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "生氣",
     [Locale.ChineseCN]: "生气",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   sherry_expression_2: {
     [Locale.EnglishUS]: "Sad",
@@ -122,6 +137,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "悲傷",
     [Locale.ChineseCN]: "悲伤",
     [Locale.Japanese]: "悲しみ",
+    [Locale.Korean]: "슬픔",
   },
   sherry_expression_3: {
     [Locale.EnglishUS]: "Joy",
@@ -129,6 +145,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   sherry_expression_4: {
     [Locale.EnglishUS]: "Shy",
@@ -136,6 +153,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   sherry_expression_5: {
     [Locale.EnglishUS]: "Speechless",
@@ -143,6 +161,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   sherry_expression_6: {
     [Locale.EnglishUS]: "Joy (eyes closed)",
@@ -150,6 +169,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅（閉眼）",
     [Locale.ChineseCN]: "喜悦（闭眼）",
     [Locale.Japanese]: "喜び（目閉じ）",
+    [Locale.Korean]: "기쁨 (눈 감음)",
   },
   sherry_expression_7: {
     [Locale.EnglishUS]: "Surprised",
@@ -157,6 +177,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Hanna expressions (5 total)
   hanna_expression_1: {
@@ -165,6 +186,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   hanna_expression_2: {
     [Locale.EnglishUS]: "Shy",
@@ -172,6 +194,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   hanna_expression_3: {
     [Locale.EnglishUS]: "Displeased",
@@ -179,6 +202,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅",
     [Locale.ChineseCN]: "不悦",
     [Locale.Japanese]: "不機嫌",
+    [Locale.Korean]: "언짢음",
   },
   hanna_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -186,6 +210,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   hanna_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -193,6 +218,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Anan expressions (9 total)
   anan_expression_1: {
@@ -201,6 +227,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語（沒拿素描本）",
     [Locale.ChineseCN]: "无语（没拿素描本）",
     [Locale.Japanese]: "呆れ（スケッチブックなし）",
+    [Locale.Korean]: "말문이 막힘 (스케치북 없음)",
   },
   anan_expression_2: {
     [Locale.EnglishUS]: "Shy (hands down, no sketchbook)",
@@ -208,6 +235,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞（沒抬起手、沒拿素描本）",
     [Locale.ChineseCN]: "害羞（没抬起手、没拿素描本）",
     [Locale.Japanese]: "照れ（手を上げず・スケッチブックなし）",
+    [Locale.Korean]: "부끄러움 (손 내림, 스케치북 없음)",
   },
   anan_expression_3: {
     [Locale.EnglishUS]: "Confused",
@@ -215,6 +243,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "困惑",
     [Locale.ChineseCN]: "困惑",
     [Locale.Japanese]: "困惑",
+    [Locale.Korean]: "당황",
   },
   anan_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -222,6 +251,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   anan_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -229,6 +259,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   anan_expression_6: {
     [Locale.EnglishUS]: "Shy (with sketchbook)",
@@ -236,6 +267,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞（拿著素描本）",
     [Locale.ChineseCN]: "害羞（拿着素描本）",
     [Locale.Japanese]: "照れ（スケッチブックあり）",
+    [Locale.Korean]: "부끄러움 (스케치북 있음)",
   },
   anan_expression_7: {
     [Locale.EnglishUS]: "Thinking",
@@ -243,6 +275,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "思考",
     [Locale.ChineseCN]: "思考",
     [Locale.Japanese]: "考え中",
+    [Locale.Korean]: "생각 중",
   },
   anan_expression_8: {
     [Locale.EnglishUS]: "Shy (hand raised, no sketchbook)",
@@ -250,6 +283,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞（抬起手、沒拿素描本）",
     [Locale.ChineseCN]: "害羞（抬起手、没拿素描本）",
     [Locale.Japanese]: "照れ（手を上げ・スケッチブックなし）",
+    [Locale.Korean]: "부끄러움 (손 듦, 스케치북 없음)",
   },
   anan_expression_9: {
     [Locale.EnglishUS]: "Speechless (with sketchbook)",
@@ -257,6 +291,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語（拿著素描本）",
     [Locale.ChineseCN]: "无语（拿着素描本）",
     [Locale.Japanese]: "呆れ（スケッチブックあり）",
+    [Locale.Korean]: "말문이 막힘 (스케치북 있음)",
   },
   // Yuki expressions (18 total)
   yuki_expression_1: {
@@ -265,6 +300,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "微笑",
     [Locale.ChineseCN]: "微笑",
     [Locale.Japanese]: "微笑み",
+    [Locale.Korean]: "미소",
   },
   yuki_expression_2: {
     [Locale.EnglishUS]: "Smirk",
@@ -272,6 +308,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "冷笑",
     [Locale.ChineseCN]: "冷笑",
     [Locale.Japanese]: "冷笑",
+    [Locale.Korean]: "냉소",
   },
   yuki_expression_3: {
     [Locale.EnglishUS]: "Smile (eyes closed)",
@@ -279,6 +316,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "微笑（閉眼）",
     [Locale.ChineseCN]: "微笑（闭眼）",
     [Locale.Japanese]: "微笑み（目閉じ）",
+    [Locale.Korean]: "미소 (눈 감음)",
   },
   yuki_expression_4: {
     [Locale.EnglishUS]: "Calm",
@@ -286,6 +324,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   yuki_expression_5: {
     [Locale.EnglishUS]: "Calm (slightly squinting)",
@@ -293,6 +332,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜（微微眯眼）",
     [Locale.ChineseCN]: "平静（微微眯眼）",
     [Locale.Japanese]: "平静（少し目を細め）",
+    [Locale.Korean]: "차분함 (살짝 실눈)",
   },
   yuki_expression_6: {
     [Locale.EnglishUS]: "Calm (dull eyes)",
@@ -300,6 +340,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜（眼神黯淡）",
     [Locale.ChineseCN]: "平静（眼神黯淡）",
     [Locale.Japanese]: "平静（虚ろな目）",
+    [Locale.Korean]: "차분함 (공허한 눈)",
   },
   yuki_expression_7: {
     [Locale.EnglishUS]: "Head-Tilt Smile",
@@ -307,6 +348,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "歪頭微笑",
     [Locale.ChineseCN]: "歪头微笑",
     [Locale.Japanese]: "首かしげ微笑み",
+    [Locale.Korean]: "고개 갸웃 미소",
   },
   yuki_expression_8: {
     [Locale.EnglishUS]: "❄️👌",
@@ -314,6 +356,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "❄️👌",
     [Locale.ChineseCN]: "❄️👌",
     [Locale.Japanese]: "❄️👌",
+    [Locale.Korean]: "❄️👌",
   },
   yuki_expression_9: {
     [Locale.EnglishUS]: "Humanity, Perish ❄️👇",
@@ -321,6 +364,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "人類滅絕吧 ❄️👇",
     [Locale.ChineseCN]: "人类灭绝吧 ❄️👇",
     [Locale.Japanese]: "人類よ滅べ ❄️👇",
+    [Locale.Korean]: "인류여, 멸망하라 ❄️👇",
   },
   yuki_expression_10: {
     [Locale.EnglishUS]: "Humanity, Perish ❄️👇 (smirk)",
@@ -328,6 +372,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "人類滅絕吧 ❄️👇（冷笑）",
     [Locale.ChineseCN]: "人类灭绝吧 ❄️👇（冷笑）",
     [Locale.Japanese]: "人類よ滅べ ❄️👇（冷笑）",
+    [Locale.Korean]: "인류여, 멸망하라 ❄️👇 (냉소)",
   },
   yuki_expression_11: {
     [Locale.EnglishUS]: "Speechless",
@@ -335,6 +380,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   yuki_expression_12: {
     [Locale.EnglishUS]: "Pondering",
@@ -342,6 +388,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "沈思",
     [Locale.ChineseCN]: "沉思",
     [Locale.Japanese]: "物思い",
+    [Locale.Korean]: "사색",
   },
   yuki_expression_13: {
     [Locale.EnglishUS]: "Displeased ❄️👌",
@@ -349,6 +396,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅 ❄️👌",
     [Locale.ChineseCN]: "不悦 ❄️👌",
     [Locale.Japanese]: "不機嫌 ❄️👌",
+    [Locale.Korean]: "언짢음 ❄️👌",
   },
   yuki_expression_14: {
     [Locale.EnglishUS]: "Surprised",
@@ -356,6 +404,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   yuki_expression_15: {
     [Locale.EnglishUS]: "Angry",
@@ -363,6 +412,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "憤怒",
     [Locale.ChineseCN]: "愤怒",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   yuki_expression_16: {
     [Locale.EnglishUS]: "Smug",
@@ -370,6 +420,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "得意",
     [Locale.ChineseCN]: "得意",
     [Locale.Japanese]: "得意げ",
+    [Locale.Korean]: "의기양양",
   },
   yuki_expression_17: {
     [Locale.EnglishUS]: "Joy",
@@ -377,6 +428,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   yuki_expression_18: {
     [Locale.EnglishUS]: "Calm (head tilted)",
@@ -384,6 +436,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜（歪頭）",
     [Locale.ChineseCN]: "平静（歪头）",
     [Locale.Japanese]: "平静（首かしげ）",
+    [Locale.Korean]: "차분함 (고개 갸웃)",
   },
   // Meruru expressions (6 total)
   meruru_expression_1: {
@@ -392,6 +445,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "悲傷",
     [Locale.ChineseCN]: "悲伤",
     [Locale.Japanese]: "悲しみ",
+    [Locale.Korean]: "슬픔",
   },
   meruru_expression_2: {
     [Locale.EnglishUS]: "Worried",
@@ -399,6 +453,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "擔憂",
     [Locale.ChineseCN]: "担忧",
     [Locale.Japanese]: "心配",
+    [Locale.Korean]: "걱정",
   },
   meruru_expression_3: {
     [Locale.EnglishUS]: "Joy",
@@ -406,6 +461,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   meruru_expression_4: {
     [Locale.EnglishUS]: "Worried (squinting)",
@@ -413,6 +469,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "擔憂（瞇眼）",
     [Locale.ChineseCN]: "担忧（眯眼）",
     [Locale.Japanese]: "心配（目を細め）",
+    [Locale.Korean]: "걱정 (실눈)",
   },
   meruru_expression_5: {
     [Locale.EnglishUS]: "Smirk",
@@ -420,6 +477,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "冷笑",
     [Locale.ChineseCN]: "冷笑",
     [Locale.Japanese]: "冷笑",
+    [Locale.Korean]: "냉소",
   },
   meruru_expression_6: {
     [Locale.EnglishUS]: "Surprised",
@@ -427,6 +485,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Noa expressions (6 total)
   noa_expression_1: {
@@ -435,6 +494,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "氣噗噗",
     [Locale.ChineseCN]: "气噗噗",
     [Locale.Japanese]: "ぷんぷん",
+    [Locale.Korean]: "뾰로통",
   },
   noa_expression_2: {
     [Locale.EnglishUS]: "Speechless",
@@ -442,6 +502,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   noa_expression_3: {
     [Locale.EnglishUS]: "Shy",
@@ -449,6 +510,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   noa_expression_4: {
     [Locale.EnglishUS]: "Fearful",
@@ -456,6 +518,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "恐懼",
     [Locale.ChineseCN]: "恐惧",
     [Locale.Japanese]: "恐怖",
+    [Locale.Korean]: "두려움",
   },
   noa_expression_5: {
     [Locale.EnglishUS]: "Joy",
@@ -463,6 +526,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   noa_expression_6: {
     [Locale.EnglishUS]: "Surprised",
@@ -470,6 +534,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Reia expressions (7 total)
   reia_expression_1: {
@@ -478,6 +543,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "憤怒",
     [Locale.ChineseCN]: "愤怒",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   reia_expression_2: {
     [Locale.EnglishUS]: "Sad",
@@ -485,6 +551,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "悲傷",
     [Locale.ChineseCN]: "悲伤",
     [Locale.Japanese]: "悲しみ",
+    [Locale.Korean]: "슬픔",
   },
   reia_expression_3: {
     [Locale.EnglishUS]: "Speechless",
@@ -492,6 +559,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   reia_expression_4: {
     [Locale.EnglishUS]: "Shy",
@@ -499,6 +567,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   reia_expression_5: {
     [Locale.EnglishUS]: "Worried",
@@ -506,6 +575,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "擔憂",
     [Locale.ChineseCN]: "担忧",
     [Locale.Japanese]: "心配",
+    [Locale.Korean]: "걱정",
   },
   reia_expression_6: {
     [Locale.EnglishUS]: "Joy",
@@ -513,6 +583,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   reia_expression_7: {
     [Locale.EnglishUS]: "Surprised",
@@ -520,6 +591,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Miria expressions (4 total)
   miria_expression_1: {
@@ -528,6 +600,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   miria_expression_2: {
     [Locale.EnglishUS]: "Shy",
@@ -535,6 +608,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   miria_expression_3: {
     [Locale.EnglishUS]: "Displeased",
@@ -542,6 +616,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅",
     [Locale.ChineseCN]: "不悦",
     [Locale.Japanese]: "不機嫌",
+    [Locale.Korean]: "언짢음",
   },
   miria_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -549,6 +624,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   // Nanoka expressions (5 total)
   nanoka_expression_1: {
@@ -557,6 +633,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   nanoka_expression_2: {
     [Locale.EnglishUS]: "Shy",
@@ -564,6 +641,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   nanoka_expression_3: {
     [Locale.EnglishUS]: "Displeased",
@@ -571,6 +649,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅",
     [Locale.ChineseCN]: "不悦",
     [Locale.Japanese]: "不機嫌",
+    [Locale.Korean]: "언짢음",
   },
   nanoka_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -578,6 +657,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   nanoka_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -585,6 +665,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Margo expressions (5 total)
   margo_expression_1: {
@@ -593,6 +674,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   margo_expression_2: {
     [Locale.EnglishUS]: "Shy",
@@ -600,6 +682,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "부끄러움",
   },
   margo_expression_3: {
     [Locale.EnglishUS]: "Confused",
@@ -607,6 +690,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "困惑",
     [Locale.ChineseCN]: "困惑",
     [Locale.Japanese]: "困惑",
+    [Locale.Korean]: "당황",
   },
   margo_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -614,6 +698,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   margo_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -621,6 +706,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Alisa expressions (6 total)
   alisa_expression_1: {
@@ -629,6 +715,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "悲傷",
     [Locale.ChineseCN]: "悲伤",
     [Locale.Japanese]: "悲しみ",
+    [Locale.Korean]: "슬픔",
   },
   alisa_expression_2: {
     [Locale.EnglishUS]: "Calm",
@@ -636,6 +723,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   alisa_expression_3: {
     [Locale.EnglishUS]: "Speechless",
@@ -643,6 +731,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "無語",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   alisa_expression_4: {
     [Locale.EnglishUS]: "Angry",
@@ -650,6 +739,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "憤怒",
     [Locale.ChineseCN]: "愤怒",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   alisa_expression_5: {
     [Locale.EnglishUS]: "Joy",
@@ -657,6 +747,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   alisa_expression_6: {
     [Locale.EnglishUS]: "Surprised",
@@ -664,6 +755,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   // Coco expressions (5 total)
   coco_expression_1: {
@@ -672,6 +764,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "平靜",
     [Locale.ChineseCN]: "平静",
     [Locale.Japanese]: "平静",
+    [Locale.Korean]: "차분함",
   },
   coco_expression_2: {
     [Locale.EnglishUS]: "Displeased",
@@ -679,6 +772,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "不悅",
     [Locale.ChineseCN]: "不悦",
     [Locale.Japanese]: "不機嫌",
+    [Locale.Korean]: "언짢음",
   },
   coco_expression_3: {
     [Locale.EnglishUS]: "Confused",
@@ -686,6 +780,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "困惑",
     [Locale.ChineseCN]: "困惑",
     [Locale.Japanese]: "困惑",
+    [Locale.Korean]: "당황",
   },
   coco_expression_4: {
     [Locale.EnglishUS]: "Joy",
@@ -693,6 +788,7 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "喜悅",
     [Locale.ChineseCN]: "喜悦",
     [Locale.Japanese]: "喜び",
+    [Locale.Korean]: "기쁨",
   },
   coco_expression_5: {
     [Locale.EnglishUS]: "Surprised",
@@ -700,5 +796,6 @@ export const MANOSABA_EXPRESSION_NAMES: Record<string, LocalizationMap> = {
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
 };

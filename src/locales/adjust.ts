@@ -25,6 +25,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "調整",
     [Locale.ChineseCN]: "调整",
     [Locale.Japanese]: "調整",
+    [Locale.Korean]: "조정",
   } as LocaleRecord,
   effectsButton: {
     [Locale.EnglishUS]: "Effects",
@@ -32,6 +33,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "效果",
     [Locale.ChineseCN]: "效果",
     [Locale.Japanese]: "エフェクト",
+    [Locale.Korean]: "효과",
   } as LocaleRecord,
   adjustModalTitle: {
     [Locale.EnglishUS]: "Adjust image",
@@ -39,6 +41,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "調整圖片",
     [Locale.ChineseCN]: "调整图片",
     [Locale.Japanese]: "画像を調整",
+    [Locale.Korean]: "이미지 조정",
   } as LocaleRecord,
   effectsModalTitle: {
     [Locale.EnglishUS]: "Image effects",
@@ -46,6 +49,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "圖片效果",
     [Locale.ChineseCN]: "图片效果",
     [Locale.Japanese]: "画像エフェクト",
+    [Locale.Korean]: "이미지 효과",
   } as LocaleRecord,
   textLabel: {
     [Locale.EnglishUS]: "Text",
@@ -53,6 +57,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "文字",
     [Locale.ChineseCN]: "文字",
     [Locale.Japanese]: "テキスト",
+    [Locale.Korean]: "텍스트",
   } as LocaleRecord,
   expressionLabel: {
     [Locale.EnglishUS]: "Expression",
@@ -60,6 +65,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "表情",
     [Locale.ChineseCN]: "表情",
     [Locale.Japanese]: "表情",
+    [Locale.Korean]: "표정",
   } as LocaleRecord,
   fontLabel: {
     [Locale.EnglishUS]: "Font",
@@ -67,6 +73,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "字體",
     [Locale.ChineseCN]: "字体",
     [Locale.Japanese]: "フォント",
+    [Locale.Korean]: "글꼴",
   } as LocaleRecord,
   fontSizeCapLabel: {
     [Locale.EnglishUS]: "Max font size",
@@ -74,6 +81,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "最大字體大小",
     [Locale.ChineseCN]: "最大字体大小",
     [Locale.Japanese]: "最大フォントサイズ",
+    [Locale.Korean]: "최대 글꼴 크기",
   } as LocaleRecord,
   fontSizeLabel: {
     [Locale.EnglishUS]: "Font size",
@@ -81,6 +89,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "字體大小",
     [Locale.ChineseCN]: "字体大小",
     [Locale.Japanese]: "フォントサイズ",
+    [Locale.Korean]: "글꼴 크기",
   } as LocaleRecord,
   layoutLabel: {
     [Locale.EnglishUS]: "Text layout",
@@ -88,6 +97,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "文字排版",
     [Locale.ChineseCN]: "文字排版",
     [Locale.Japanese]: "テキストレイアウト",
+    [Locale.Korean]: "텍스트 레이아웃",
   } as LocaleRecord,
   filterLabel: {
     [Locale.EnglishUS]: "Filter",
@@ -95,6 +105,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "濾鏡",
     [Locale.ChineseCN]: "滤镜",
     [Locale.Japanese]: "フィルター",
+    [Locale.Korean]: "필터",
   } as LocaleRecord,
   stretchLabel: {
     [Locale.EnglishUS]: "Background fit",
@@ -102,6 +113,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "背景符合模式",
     [Locale.ChineseCN]: "背景适应模式",
     [Locale.Japanese]: "背景フィットモード",
+    [Locale.Korean]: "배경 맞춤",
   } as LocaleRecord,
   overlayOption: {
     [Locale.EnglishUS]: "Overlay effect",
@@ -109,6 +121,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "疊加效果",
     [Locale.ChineseCN]: "叠加效果",
     [Locale.Japanese]: "オーバーレイ効果",
+    [Locale.Korean]: "오버레이 효과",
   } as LocaleRecord,
   wrapOption: {
     [Locale.EnglishUS]: "Knuth-Plass text wrapping",
@@ -116,6 +129,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "Knuth-Plass 換行",
     [Locale.ChineseCN]: "Knuth-Plass 换行",
     [Locale.Japanese]: "Knuth-Plassでの折り返し",
+    [Locale.Korean]: "Knuth-Plass 줄바꿈",
   } as LocaleRecord,
   highlightOption: {
     [Locale.EnglishUS]: "Highlight bracketed text",
@@ -123,6 +137,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "強調括號內文字",
     [Locale.ChineseCN]: "强调括号内文字",
     [Locale.Japanese]: "括弧内のテキストを強調",
+    [Locale.Korean]: "괄호 안 텍스트 강조",
   } as LocaleRecord,
   fineTuneLabel: {
     [Locale.EnglishUS]: "Fine-tune",
@@ -130,6 +145,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "微調",
     [Locale.ChineseCN]: "微调",
     [Locale.Japanese]: "微調整",
+    [Locale.Korean]: "미세 조정",
   } as LocaleRecord,
   languageLabel: {
     [Locale.EnglishUS]: "Name language",
@@ -137,6 +153,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "名字語言",
     [Locale.ChineseCN]: "名字语言",
     [Locale.Japanese]: "名前の言語",
+    [Locale.Korean]: "이름 언어",
   } as LocaleRecord,
   backgroundIdLabel: {
     [Locale.EnglishUS]: "Background ID",
@@ -144,6 +161,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "背景 ID",
     [Locale.ChineseCN]: "背景 ID",
     [Locale.Japanese]: "背景ID",
+    [Locale.Korean]: "배경 ID",
   } as LocaleRecord,
   keyValueFieldHint: {
     [Locale.EnglishUS]: 'key=value pairs. Type "help" for the full option list.',
@@ -151,6 +169,8 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "key=value 格式。輸入 help 查看完整選項列表。",
     [Locale.ChineseCN]: "key=value 格式。输入 help 查看完整选项列表。",
     [Locale.Japanese]: "key=value 形式。help と入力すると全オプションを表示します。",
+    [Locale.Korean]:
+      'key=value 형식이에요. 전체 옵션 목록을 보려면 "help"를 입력하세요.',
   } as LocaleRecord,
   defaultMarker: {
     [Locale.EnglishUS]: "Default",
@@ -158,6 +178,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "預設",
     [Locale.ChineseCN]: "默认",
     [Locale.Japanese]: "デフォルト",
+    [Locale.Korean]: "기본값",
   } as LocaleRecord,
   onLabel: {
     [Locale.EnglishUS]: "On",
@@ -165,6 +186,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "開啟",
     [Locale.ChineseCN]: "开启",
     [Locale.Japanese]: "オン",
+    [Locale.Korean]: "켜짐",
   } as LocaleRecord,
   offLabel: {
     [Locale.EnglishUS]: "Off",
@@ -172,6 +194,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "關閉",
     [Locale.ChineseCN]: "关闭",
     [Locale.Japanese]: "オフ",
+    [Locale.Korean]: "꺼짐",
   } as LocaleRecord,
   defaultOn: {
     [Locale.EnglishUS]: "Default: on",
@@ -179,6 +202,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "預設：開啟",
     [Locale.ChineseCN]: "默认：开启",
     [Locale.Japanese]: "デフォルト：オン",
+    [Locale.Korean]: "기본값: 켜짐",
   } as LocaleRecord,
   defaultOff: {
     [Locale.EnglishUS]: "Default: off",
@@ -186,6 +210,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "預設：關閉",
     [Locale.ChineseCN]: "默认：关闭",
     [Locale.Japanese]: "デフォルト：オフ",
+    [Locale.Korean]: "기본값: 꺼짐",
   } as LocaleRecord,
   fontSizeAutoDefault: {
     [Locale.EnglishUS]: "Default: automatic (max 64)",
@@ -193,6 +218,7 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseTW]: "預設：自動（最大 64）",
     [Locale.ChineseCN]: "默认：自动（最大 64）",
     [Locale.Japanese]: "デフォルト：自動（最大64）",
+    [Locale.Korean]: "기본값: 자동 (최대 64)",
   } as LocaleRecord,
   helpAppliedNote: {
     [Locale.EnglishUS]:
@@ -203,6 +229,8 @@ export const ADJUST_UI_LABELS = {
     [Locale.ChineseCN]: "其他更改已应用；输入 help 的字段保留原有的值。",
     [Locale.Japanese]:
       "他の変更は適用されました。help と入力した欄は以前の値のままです。",
+    [Locale.Korean]:
+      "다른 변경 사항은 적용됐어요. help를 입력한 칸은 이전 값이 유지돼요.",
   } as LocaleRecord,
 } as const;
 
@@ -328,6 +356,27 @@ Example: \`brightness=1.2 hue=90 tint=ff000055\``,
 
 欄を空にするとデフォルトに戻ります。
 例：\`brightness=1.2 hue=90 tint=ff000055\``,
+  [Locale.Korean]: `**미세 조정** (공백으로 구분한 key=value 쌍)
+\`brightness\`, \`contrast\`: 0.1 ~ 3 (배율, 1 = 변경 없음)
+\`saturation\`: 0 ~ 5 (0 = 회색조, 1 = 변경 없음)
+\`hue\`: -360 ~ 360 (각도)
+\`alpha\`: 0 ~ 1 (불투명도)
+\`scale\`, \`scale_x\`, \`scale_y\`: 0.1 ~ 2 (크기 배율)
+\`rotate\`: -360 ~ 360 (각도)
+\`blur\`: 0.3 ~ 50, \`sharpen\`: 0.5 ~ 10 (강도)
+\`tint\`: 16진수 색상 오버레이, RRGGBB 또는 RRGGBBAA (예: \`tint=ff000066\`은 붉은 분노 효과)
+
+**필터 설정**
+하프톤: \`dot_size\` 4 ~ 24 (기본값 4), \`dot_angle\` 0 ~ 90 (기본값 45)
+디더링: \`px_size\` 1 ~ 8 (기본값 2), \`color_steps\` 2 ~ 8 (기본값 2)
+종이 질감: \`grain\` 0.1 ~ 3 (기본값 1)
+히트맵은 설정이 없어요.
+
+**출력**
+\`format\`: \`webp\` (기본값), \`png\`, \`jpg\` (첨부 파일 형식, jpg는 투명도를 지원하지 않아요)
+
+칸을 비우면 기본값으로 초기화돼요.
+예: \`brightness=1.2 hue=90 tint=ff000055\``,
 };
 
 const FINE_TUNE_INVALID_PREFIXES: LocaleRecord = {
@@ -336,6 +385,7 @@ const FINE_TUNE_INVALID_PREFIXES: LocaleRecord = {
   [Locale.ChineseTW]: "無效的輸入：{tokens}",
   [Locale.ChineseCN]: "无效的输入：{tokens}",
   [Locale.Japanese]: "無効な入力です：{tokens}",
+  [Locale.Korean]: "잘못된 입력이에요: {tokens}",
 };
 
 /**
@@ -384,6 +434,7 @@ export const FILTER_NAME_LOCALIZATIONS: Record<ImageFilterId, LocaleRecord> = {
     [Locale.ChineseTW]: "無",
     [Locale.ChineseCN]: "无",
     [Locale.Japanese]: "なし",
+    [Locale.Korean]: "없음",
   },
   paper_texture: {
     [Locale.EnglishUS]: "Paper texture",
@@ -391,6 +442,7 @@ export const FILTER_NAME_LOCALIZATIONS: Record<ImageFilterId, LocaleRecord> = {
     [Locale.ChineseTW]: "紙張紋理",
     [Locale.ChineseCN]: "纸张纹理",
     [Locale.Japanese]: "紙のテクスチャ",
+    [Locale.Korean]: "종이 질감",
   },
   halftone_dots: {
     [Locale.EnglishUS]: "Halftone",
@@ -398,6 +450,7 @@ export const FILTER_NAME_LOCALIZATIONS: Record<ImageFilterId, LocaleRecord> = {
     [Locale.ChineseTW]: "半色調網點",
     [Locale.ChineseCN]: "半色调网点",
     [Locale.Japanese]: "ハーフトーン",
+    [Locale.Korean]: "하프톤",
   },
   image_dithering: {
     [Locale.EnglishUS]: "Dithering",
@@ -405,6 +458,7 @@ export const FILTER_NAME_LOCALIZATIONS: Record<ImageFilterId, LocaleRecord> = {
     [Locale.ChineseTW]: "抖動",
     [Locale.ChineseCN]: "抖动",
     [Locale.Japanese]: "ディザリング",
+    [Locale.Korean]: "디더링",
   },
   heatmap: {
     [Locale.EnglishUS]: "Heatmap",
@@ -412,6 +466,7 @@ export const FILTER_NAME_LOCALIZATIONS: Record<ImageFilterId, LocaleRecord> = {
     [Locale.ChineseTW]: "熱力圖",
     [Locale.ChineseCN]: "热力图",
     [Locale.Japanese]: "ヒートマップ",
+    [Locale.Korean]: "히트맵",
   },
 };
 

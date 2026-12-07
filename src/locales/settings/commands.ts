@@ -17,6 +17,7 @@ export const SETTINGS_COMMAND_LOCALIZATIONS = {
     [Locale.ChineseTW]: "設定此伺服器的機器人",
     [Locale.ChineseCN]: "配置此服务器的机器人",
     [Locale.Japanese]: "このサーバーのボット設定を構成",
+    [Locale.Korean]: "이 서버의 봇 설정 구성",
   } as LocalizationMap,
 
   // Channel mode choices (used in default channels panel)
@@ -27,6 +28,7 @@ export const SETTINGS_COMMAND_LOCALIZATIONS = {
       [Locale.ChineseTW]: "所有頻道",
       [Locale.ChineseCN]: "所有频道",
       [Locale.Japanese]: "すべてのチャンネル",
+      [Locale.Korean]: "모든 채널",
     } as LocalizationMap,
     whitelist: {
       [Locale.EnglishUS]: "Whitelist",
@@ -34,6 +36,7 @@ export const SETTINGS_COMMAND_LOCALIZATIONS = {
       [Locale.ChineseTW]: "白名單",
       [Locale.ChineseCN]: "白名单",
       [Locale.Japanese]: "ホワイトリスト",
+      [Locale.Korean]: "허용 목록",
     } as LocalizationMap,
     blacklist: {
       [Locale.EnglishUS]: "Blacklist",
@@ -41,6 +44,7 @@ export const SETTINGS_COMMAND_LOCALIZATIONS = {
       [Locale.ChineseTW]: "黑名單",
       [Locale.ChineseCN]: "黑名单",
       [Locale.Japanese]: "ブラックリスト",
+      [Locale.Korean]: "차단 목록",
     } as LocalizationMap,
   },
 } as const;

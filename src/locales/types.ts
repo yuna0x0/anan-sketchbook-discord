@@ -19,6 +19,7 @@ export const SUPPORTED_LOCALES = [
   Locale.ChineseTW,
   Locale.ChineseCN,
   Locale.Japanese,
+  Locale.Korean,
 ] as const;
 
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
@@ -31,6 +32,7 @@ export const SUPPORTED_GUILD_LANGUAGES = [
   Locale.ChineseTW,
   Locale.ChineseCN,
   Locale.Japanese,
+  Locale.Korean,
 ] as const;
 
 export type SupportedGuildLanguage = (typeof SUPPORTED_GUILD_LANGUAGES)[number];

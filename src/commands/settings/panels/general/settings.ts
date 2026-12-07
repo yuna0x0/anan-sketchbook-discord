@@ -115,6 +115,11 @@ export function buildGeneralPanel(
             value: Locale.Japanese,
             default: settings.default_language === Locale.Japanese,
           },
+          {
+            label: getLanguageDisplay(Locale.Korean, locale),
+            value: Locale.Korean,
+            default: settings.default_language === Locale.Korean,
+          },
         ]),
     );
 

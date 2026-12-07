@@ -115,6 +115,7 @@ describe("about embed", () => {
     Locale.ChineseTW,
     Locale.ChineseCN,
     Locale.Japanese,
+    Locale.Korean,
   ]) {
     it(`should show version, author, license and source for ${locale}`, () => {
       const embed = buildAboutEmbed(locale, info).toJSON();

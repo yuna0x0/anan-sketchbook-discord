@@ -19,6 +19,7 @@ export const DIALOGUE_MESSAGES = {
     [Locale.ChineseTW]: "請先選擇一個角色",
     [Locale.ChineseCN]: "请先选择一个角色",
     [Locale.Japanese]: "先にキャラクターを選択してください",
+    [Locale.Korean]: "먼저 캐릭터를 선택해 주세요",
   } as LocaleRecord,
   unknownCharacter: {
     [Locale.EnglishUS]:
@@ -31,6 +32,8 @@ export const DIALOGUE_MESSAGES = {
       "{gameName} 没有这个角色：{characterId}。请使用自动完成选择此游戏的角色。",
     [Locale.Japanese]:
       "{gameName} に存在しないキャラクターです：{characterId}。オートコンプリートでこのゲームのキャラクターを選択してください。",
+    [Locale.Korean]:
+      "{gameName}에 없는 캐릭터예요: {characterId}. 자동 완성으로 이 게임의 캐릭터를 선택해 주세요.",
   } as LocaleRecord,
   characterWrongGame: {
     [Locale.EnglishUS]:
@@ -43,6 +46,8 @@ export const DIALOGUE_MESSAGES = {
       "{characterName} 属于 {otherGame}，但当前选择的游戏是 {selectedGame}。请将 game 选项设为 {otherGame} 以使用此角色。",
     [Locale.Japanese]:
       "{characterName} は {otherGame} のキャラクターですが、選択中のゲームは {selectedGame} です。このキャラクターを使うには game オプションを {otherGame} に設定してください。",
+    [Locale.Korean]:
+      "{characterName}은(는) {otherGame}의 캐릭터지만, 현재 {selectedGame}이(가) 선택되어 있어요. 이 캐릭터를 사용하려면 game 옵션을 {otherGame}(으)로 설정해 주세요.",
   } as LocaleRecord,
   characterWrongGameMultiple: {
     [Locale.EnglishUS]:
@@ -55,6 +60,8 @@ export const DIALOGUE_MESSAGES = {
       "角色 {characterId} 不在 {selectedGame} 中，但存在于：{otherGames}。请将 game 选项设为其中一款游戏以使用此角色。",
     [Locale.Japanese]:
       "キャラクター {characterId} は {selectedGame} にはいませんが、次のゲームに存在します：{otherGames}。使用するには game オプションをいずれかのゲームに設定してください。",
+    [Locale.Korean]:
+      "캐릭터 {characterId}은(는) {selectedGame}에 없지만 다음 게임에 있어요: {otherGames}. 사용하려면 game 옵션을 이 중 하나로 설정해 주세요.",
   } as LocaleRecord,
   invalidExpression: {
     [Locale.EnglishUS]:
@@ -67,6 +74,8 @@ export const DIALOGUE_MESSAGES = {
       "{gameName} 的 {characterName} 没有这个表情。请使用自动完成选择表情。",
     [Locale.Japanese]:
       "{gameName} の {characterName} にはこの表情がありません。オートコンプリートで表情を選択してください。",
+    [Locale.Korean]:
+      "{gameName}의 {characterName}에게는 해당 표정이 없어요. 자동 완성으로 표정을 선택해 주세요.",
   } as LocaleRecord,
   unknownBackground: {
     [Locale.EnglishUS]:
@@ -79,6 +88,8 @@ export const DIALOGUE_MESSAGES = {
       "{gameName} 没有这个背景：{backgroundId}。请使用自动完成查看此游戏的可用背景。",
     [Locale.Japanese]:
       "{gameName} に存在しない背景です：{backgroundId}。オートコンプリートでこのゲームの背景を確認してください。",
+    [Locale.Korean]:
+      "{gameName}에 없는 배경이에요: {backgroundId}. 자동 완성으로 이 게임의 배경을 확인해 주세요.",
   } as LocaleRecord,
   backgroundWrongGame: {
     [Locale.EnglishUS]:
@@ -91,6 +102,8 @@ export const DIALOGUE_MESSAGES = {
       "此背景属于 {otherGame}，但当前选择的游戏是 {selectedGame}。请将 game 选项设为 {otherGame} 以使用此背景。",
     [Locale.Japanese]:
       "この背景は {otherGame} のものですが、選択中のゲームは {selectedGame} です。使用するには game オプションを {otherGame} に設定してください。",
+    [Locale.Korean]:
+      "이 배경은 {otherGame}의 배경이지만, 현재 {selectedGame}이(가) 선택되어 있어요. 사용하려면 game 옵션을 {otherGame}(으)로 설정해 주세요.",
   } as LocaleRecord,
   backgroundWrongGameMultiple: {
     [Locale.EnglishUS]:
@@ -103,6 +116,8 @@ export const DIALOGUE_MESSAGES = {
       "背景 {backgroundId} 不在 {selectedGame} 中，但存在于：{otherGames}。请将 game 选项设为其中一款游戏以使用此背景。",
     [Locale.Japanese]:
       "背景 {backgroundId} は {selectedGame} にはありませんが、次のゲームに存在します：{otherGames}。使用するには game オプションをいずれかのゲームに設定してください。",
+    [Locale.Korean]:
+      "배경 {backgroundId}은(는) {selectedGame}에 없지만 다음 게임에 있어요: {otherGames}. 사용하려면 game 옵션을 이 중 하나로 설정해 주세요.",
   } as LocaleRecord,
 } as const;
 

@@ -2,7 +2,7 @@
 
 **Natsume Anan Sketchbook** (Manosaba Discord Bot)
 
-[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | 日本語
+[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | 日本語 | [한국어](README.ko.md)
 
 [『魔法少女ノ魔女裁判』（Manosaba）](https://store.steampowered.com/app/3101040/Magical_Girl_Witch_Trials/)のスケッチブック画像とゲーム風の会話画像を生成する Discord ボットです。
 
@@ -35,7 +35,7 @@
 | キャラクター、表情、背景 | ![監房廊下で笑顔のエマ：「ねえねえヒロちゃん！このボットで、みんなのセリフが作れるんだって！」](docs/images/ja/dialogue-ema.webp)<br>![監房廊下で不機嫌なヒロ：「くだらない。私のセリフを勝手に作らないで。」](docs/images/ja/dialogue-hiro.webp) |
 | `[ ]` や `【】` で囲んだテキストをキャラクターのテーマカラーで強調 | ![ラウンジのシェリー。「大事な言葉」が青で強調表示されている](docs/images/ja/highlight.webp) |
 | 絵文字をテキスト内に描画 | ![監房で鼻歌を歌うノア。絵文字がテキスト内に描画されている](docs/images/ja/emoji.webp) |
-| 中国語のテキストと、繁体字・簡体字中国語のキャラクター名 | ![繁体字中国語のエマのセリフと名前](docs/images/zh-TW/dialogue-ema.webp)<br>![簡体字中国語のエマのセリフと名前](docs/images/zh-CN/dialogue-ema.webp) |
+| 中国語と韓国語のテキストと、繁体字中国語・簡体字中国語・韓国語のキャラクター名 | ![繁体字中国語のエマのセリフと名前](docs/images/zh-TW/dialogue-ema.webp)<br>![簡体字中国語のエマのセリフと名前](docs/images/zh-CN/dialogue-ema.webp)<br>![韓国語のエマのセリフと名前](docs/images/ko/dialogue-ema.webp) |
 
 ### 生成後の編集
 
@@ -127,7 +127,7 @@ docker compose down
 
 ## ローカライズ
 
-英語、繁体字中国語（zh-TW）、簡体字中国語（zh-CN）、日本語（ja）に対応しています。
+英語、繁体字中国語（zh-TW）、簡体字中国語（zh-CN）、日本語（ja）、韓国語（ko）に対応しています。ゲームは韓国語版が未発売のため、韓国語のキャラクター名はファンの間で使われている表記に従っています。
 
 ## ライセンス
 
@@ -136,8 +136,6 @@ Copyright (C) 2026 yuna0x0
 本プログラムはフリーソフトウェアです。Free Software Foundation が公表した GNU Affero 一般公衆利用許諾書の第 3 版、または（任意で）それ以降の版の条件のもとで、再頒布および／または改変することができます。全文は [LICENSE](LICENSE) を参照してください。
 
 改変したボットを運用する場合、AGPL によりその利用者にソースコードを提供する必要があります。`/about` コマンドはソースコードへのリンクを表示します。`.env` の `SOURCE_CODE_URL` に、あなたのバージョンを置いたリポジトリを設定してください。
-
-v1.3.1 以前のバージョンは MIT ライセンスで公開されました。それらのバージョンのコピーは引き続き MIT ライセンスのもとで利用できます。
 
 キャラクターデザイン、立ち絵、ゲーム関連の素材は Re,AER LLC./Acacia（『魔法少女ノ魔女裁判』／Manosaba）に帰属し、AGPL の対象外です。`assets/fonts/` に同梱のフォントは第三者の著作物で、それぞれのライセンスのもとで頒布されており、同じく AGPL の対象外です。本ボットは非公式のファンメイド作品であり、Re,AER LLC./Acacia とは関係がなく、承認も受けていません。
 

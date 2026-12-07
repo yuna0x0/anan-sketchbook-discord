@@ -285,6 +285,17 @@ describe("dialogue config", () => {
       assert.ok(config.length > 0, "Should have name config entries");
     });
 
+    it("every character should have a Korean name config", () => {
+      assert.ok(manosaba.supportedNameLocales.includes(Locale.Korean));
+      for (const id of getCharacterIds(manosaba)) {
+        const character = getCharacter(manosaba, id);
+        assert.ok(
+          character?.nameConfig[Locale.Korean]?.length,
+          `${id} should have a Korean name config`,
+        );
+      }
+    });
+
     it("should fallback to Japanese for unsupported locales", () => {
       const ema = getCharacter(manosaba, "ema");
       assert.ok(ema, "ema should exist");

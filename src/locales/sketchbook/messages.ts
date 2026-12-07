@@ -22,6 +22,8 @@ export const SKETCHBOOK_MESSAGES = {
     [Locale.ChineseCN]: "请提供文字或图片（或两者皆可）来生成素描本图片。",
     [Locale.Japanese]:
       "スケッチブック画像を生成するには、テキストまたは画像（または両方）を提供してください。",
+    [Locale.Korean]:
+      "스케치북 이미지를 생성하려면 텍스트나 이미지(또는 둘 다)를 입력해 주세요.",
   } as LocaleRecord,
 } as const;
 
@@ -44,6 +46,7 @@ export const SKETCHBOOK_ATTACHMENT_DESCRIPTION = {
     [Locale.ChineseTW]: "素描本上的文字：",
     [Locale.ChineseCN]: "素描本上的文字：",
     [Locale.Japanese]: "スケッチブックのテキスト：",
+    [Locale.Korean]: "텍스트가 적힌 스케치북: ",
   } as LocaleRecord,
   withImage: {
     [Locale.EnglishUS]: "Sketchbook with image",
@@ -51,6 +54,7 @@ export const SKETCHBOOK_ATTACHMENT_DESCRIPTION = {
     [Locale.ChineseTW]: "素描本上的圖片",
     [Locale.ChineseCN]: "素描本上的图片",
     [Locale.Japanese]: "スケッチブックの画像",
+    [Locale.Korean]: "이미지가 붙은 스케치북",
   } as LocaleRecord,
 } as const;
 

@@ -57,6 +57,7 @@ describe("donate links", () => {
     Locale.ChineseTW,
     Locale.ChineseCN,
     Locale.Japanese,
+    Locale.Korean,
     Locale.French,
   ]) {
     it(`should build one link button per URL for ${locale}`, () => {

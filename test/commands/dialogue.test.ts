@@ -108,6 +108,7 @@ describe("dialogue messages", () => {
     Locale.ChineseTW,
     Locale.ChineseCN,
     Locale.Japanese,
+    Locale.Korean,
   ];
 
   it("every message should cover all supported locales", () => {

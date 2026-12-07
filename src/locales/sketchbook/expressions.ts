@@ -26,6 +26,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "普通",
     [Locale.ChineseCN]: "普通",
     [Locale.Japanese]: "通常",
+    [Locale.Korean]: "기본",
   },
   [EmotionType.HAPPY]: {
     [Locale.EnglishUS]: "Happy",
@@ -33,6 +34,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "開心",
     [Locale.ChineseCN]: "开心",
     [Locale.Japanese]: "嬉しい",
+    [Locale.Korean]: "기쁨",
   },
   [EmotionType.ANGRY]: {
     [Locale.EnglishUS]: "Angry",
@@ -40,6 +42,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "生氣",
     [Locale.ChineseCN]: "生气",
     [Locale.Japanese]: "怒り",
+    [Locale.Korean]: "화남",
   },
   [EmotionType.SPEECHLESS]: {
     [Locale.EnglishUS]: "Speechless",
@@ -47,6 +50,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "無言",
     [Locale.ChineseCN]: "无语",
     [Locale.Japanese]: "呆れ",
+    [Locale.Korean]: "말문이 막힘",
   },
   [EmotionType.BLUSH]: {
     [Locale.EnglishUS]: "Blush",
@@ -54,6 +58,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "害羞",
     [Locale.ChineseCN]: "害羞",
     [Locale.Japanese]: "照れ",
+    [Locale.Korean]: "홍조",
   },
   [EmotionType.YANDERE]: {
     [Locale.EnglishUS]: "Yandere",
@@ -61,6 +66,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "病嬌",
     [Locale.ChineseCN]: "病娇",
     [Locale.Japanese]: "ヤンデレ",
+    [Locale.Korean]: "얀데레",
   },
   [EmotionType.CLOSED_EYES]: {
     [Locale.EnglishUS]: "Closed Eyes",
@@ -68,6 +74,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "閉眼",
     [Locale.ChineseCN]: "闭眼",
     [Locale.Japanese]: "目を閉じる",
+    [Locale.Korean]: "눈 감음",
   },
   [EmotionType.SAD]: {
     [Locale.EnglishUS]: "Sad",
@@ -75,6 +82,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "悲傷",
     [Locale.ChineseCN]: "悲伤",
     [Locale.Japanese]: "悲しい",
+    [Locale.Korean]: "슬픔",
   },
   [EmotionType.SCARED]: {
     [Locale.EnglishUS]: "Scared",
@@ -82,6 +90,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "害怕",
     [Locale.ChineseCN]: "害怕",
     [Locale.Japanese]: "怖い",
+    [Locale.Korean]: "겁먹음",
   },
   [EmotionType.EXCITED]: {
     [Locale.EnglishUS]: "Excited",
@@ -89,6 +98,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "興奮",
     [Locale.ChineseCN]: "兴奋",
     [Locale.Japanese]: "興奮",
+    [Locale.Korean]: "신남",
   },
   [EmotionType.SURPRISED]: {
     [Locale.EnglishUS]: "Surprised",
@@ -96,6 +106,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "驚訝",
     [Locale.ChineseCN]: "惊讶",
     [Locale.Japanese]: "驚き",
+    [Locale.Korean]: "놀람",
   },
   [EmotionType.CRYING]: {
     [Locale.EnglishUS]: "Crying",
@@ -103,6 +114,7 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "哭泣",
     [Locale.ChineseCN]: "哭泣",
     [Locale.Japanese]: "泣く",
+    [Locale.Korean]: "울음",
   },
   [ExpressionOption.RANDOM]: {
     [Locale.EnglishUS]: "(Random)",
@@ -110,5 +122,6 @@ export const EXPRESSION_DISPLAY_NAME_LOCALIZATIONS: Record<
     [Locale.ChineseTW]: "(隨機)",
     [Locale.ChineseCN]: "(随机)",
     [Locale.Japanese]: "(ランダム)",
+    [Locale.Korean]: "(무작위)",
   },
 };

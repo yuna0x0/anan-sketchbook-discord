@@ -217,7 +217,7 @@ describe("buildAdjustModal", () => {
       }
     ).component;
 
-    assert.equal(languageSelect.options.length, 3);
+    assert.equal(languageSelect.options.length, 4);
     const defaults = languageSelect.options.filter((o) => o.default);
     assert.equal(defaults.length, 1);
     assert.equal(defaults[0].value, "ja");

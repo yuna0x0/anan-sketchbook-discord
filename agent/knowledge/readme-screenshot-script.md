@@ -37,15 +37,6 @@ The README Usage section shows `/sketchbook` first, then `/dialogue`, then editi
 - English uses `[ ]` for highlighting; `【】` is used in the CJK lines.
 - Chinese images use the Noto Serif TC or SC fonts for dialogue text; sketchbook images use the default sketchbook font in every language.
 
-## Korean draft lines
+## Korean
 
-For when Korean support is added (character names would be the unofficial fan names, see `research/manosaba-localization.md`):
-
-| Shot | ko |
-|------|----|
-| `sketchbook` | 이 몸의 스케치북에 멋대로 쓰지 마라 |
-| `dialogue-ema` | 있잖아, 히로! 이 봇으로 모두의 대사를 만들 수 있대! |
-| `dialogue-hiro` | 시시하군. 멋대로 내 대사를 만들지 마. |
-| `highlight` | 명탐정인 저에게 맡기면 【중요한 단어】도 놓치지 않는다고요! |
-| `emoji` | 흐흥흥~♪ 오늘은 노아가 모두를 그려 줄게 🎨✨ |
-| `filter-*` | 이얍! ……이상하네요, 이 담장은 꿈쩍도 안 해요! |
+Korean lines are in the script (`ko`), with Korean name layouts and Noto Serif KR dialogue text. Korean character names are the fan names listed in `research/manosaba-localization.md`.

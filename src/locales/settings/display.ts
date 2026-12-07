@@ -17,6 +17,7 @@ export const CHANNEL_MODE_DISPLAY = {
     [Locale.ChineseTW]: "所有頻道",
     [Locale.ChineseCN]: "所有频道",
     [Locale.Japanese]: "すべてのチャンネル",
+    [Locale.Korean]: "모든 채널",
   },
   whitelist: {
     [Locale.EnglishUS]: "Whitelist Only",
@@ -24,6 +25,7 @@ export const CHANNEL_MODE_DISPLAY = {
     [Locale.ChineseTW]: "僅白名單",
     [Locale.ChineseCN]: "仅白名单",
     [Locale.Japanese]: "ホワイトリストのみ",
+    [Locale.Korean]: "허용 목록만",
   },
   blacklist: {
     [Locale.EnglishUS]: "Blacklist",
@@ -31,6 +33,7 @@ export const CHANNEL_MODE_DISPLAY = {
     [Locale.ChineseTW]: "黑名單",
     [Locale.ChineseCN]: "黑名单",
     [Locale.Japanese]: "ブラックリスト",
+    [Locale.Korean]: "차단 목록",
   },
 } as const;
 
@@ -44,6 +47,7 @@ export const LANGUAGE_DISPLAY = {
     [Locale.ChineseTW]: "英文",
     [Locale.ChineseCN]: "英文",
     [Locale.Japanese]: "英語",
+    [Locale.Korean]: "영어",
   },
   [Locale.EnglishGB]: {
     [Locale.EnglishUS]: "English (UK)",
@@ -51,6 +55,7 @@ export const LANGUAGE_DISPLAY = {
     [Locale.ChineseTW]: "英文（英國）",
     [Locale.ChineseCN]: "英文（英国）",
     [Locale.Japanese]: "英語（イギリス）",
+    [Locale.Korean]: "영어(영국)",
   },
   [Locale.ChineseTW]: {
     [Locale.EnglishUS]: "Traditional Chinese",
@@ -58,6 +63,7 @@ export const LANGUAGE_DISPLAY = {
     [Locale.ChineseTW]: "繁體中文",
     [Locale.ChineseCN]: "繁体中文",
     [Locale.Japanese]: "繁体字中国語",
+    [Locale.Korean]: "중국어 번체",
   },
   [Locale.ChineseCN]: {
     [Locale.EnglishUS]: "Simplified Chinese",
@@ -65,6 +71,7 @@ export const LANGUAGE_DISPLAY = {
     [Locale.ChineseTW]: "簡體中文",
     [Locale.ChineseCN]: "简体中文",
     [Locale.Japanese]: "簡体字中国語",
+    [Locale.Korean]: "중국어 간체",
   },
   [Locale.Japanese]: {
     [Locale.EnglishUS]: "Japanese",
@@ -72,6 +79,15 @@ export const LANGUAGE_DISPLAY = {
     [Locale.ChineseTW]: "日文",
     [Locale.ChineseCN]: "日文",
     [Locale.Japanese]: "日本語",
+    [Locale.Korean]: "일본어",
+  },
+  [Locale.Korean]: {
+    [Locale.EnglishUS]: "Korean",
+    [Locale.EnglishGB]: "Korean",
+    [Locale.ChineseTW]: "韓文",
+    [Locale.ChineseCN]: "韩文",
+    [Locale.Japanese]: "韓国語",
+    [Locale.Korean]: "한국어",
   },
 } as const;
 
