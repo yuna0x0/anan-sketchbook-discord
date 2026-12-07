@@ -123,7 +123,7 @@ To add another game to `/dialogue`, see [docs/adding-a-game.md](docs/adding-a-ga
 
 ## Localization
 
-Supports English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Japanese (ja), and Korean (ko). The game has no official Korean release yet, so Korean character names follow the names used by fans.
+Supports English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), Japanese (ja), and Korean (ko).
 
 ## License
 
