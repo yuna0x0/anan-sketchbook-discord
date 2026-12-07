@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Text Wrapper Utility
  * Provides text wrapping algorithms for fitting text within a specified width.

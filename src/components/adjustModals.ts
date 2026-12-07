@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Adjust / Effects Modals
  * Builds the modals opened from the buttons on generated image messages, and

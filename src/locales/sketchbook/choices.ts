@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Sketchbook Choice Localizations
  * Contains alignment and wrap choice localizations for the sketchbook command

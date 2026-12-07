@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Delete Button Component
  * A button attached to generated image messages that lets the command invoker

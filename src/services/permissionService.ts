@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Permission Service
  * Provides a unified interface for checking all permissions before command execution.

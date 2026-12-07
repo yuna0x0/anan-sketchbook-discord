@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Channel Permissions Repository
  * Handles CRUD operations for channel-level permissions (whitelist/blacklist).

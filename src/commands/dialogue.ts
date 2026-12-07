@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Slash Command
  * Generates in-game style dialogue images with characters, backgrounds, and styled text.

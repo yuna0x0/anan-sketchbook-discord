@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Settings Display Localizations
  * Contains channel mode and language display names with helper functions

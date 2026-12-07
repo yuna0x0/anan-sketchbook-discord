@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Configuration Tests
  * Tests for stretch modes, game-scoped characters/backgrounds helpers,

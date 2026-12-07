@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Generation Service
  * Shared parameter types and rendering entry points used by both the slash

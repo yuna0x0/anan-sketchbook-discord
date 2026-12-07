@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Settings UI Labels
  * Contains localized labels for settings UI buttons and components

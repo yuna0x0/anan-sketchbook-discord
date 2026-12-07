@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Assets Configuration
  * Provides the base assets directory path resolution

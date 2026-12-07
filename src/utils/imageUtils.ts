@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Shared Image Utilities
  * Provides unified image format detection, validation, and loading functions

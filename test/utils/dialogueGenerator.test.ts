@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Generator Tests
  * Tests for the wrapText function and the end-to-end render path

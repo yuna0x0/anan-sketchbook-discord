@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Text Wrapper Tests
  * Tests for text measurement, wrapping algorithms, and color segment parsing

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Image Utils Tests
  * Tests for image format detection, validation, and color utilities

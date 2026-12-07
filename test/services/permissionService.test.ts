@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Permission Service Tests
  * Tests for the unified permission checking service

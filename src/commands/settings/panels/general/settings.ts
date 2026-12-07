@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * General Bot Settings Panel - Bot enable/disable and language selection
  */

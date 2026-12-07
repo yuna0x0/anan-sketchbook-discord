@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Delete Button Component Tests
  * Tests for custom ID handling and the button click handler

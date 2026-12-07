@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Output Attachment Formats
  * WebP is the default (about 83% smaller than PNG at quality 90); png/jpg

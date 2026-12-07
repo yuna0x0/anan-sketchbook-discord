@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Sketchbook Expression Localizations
  * Contains expression display name localizations for the sketchbook command

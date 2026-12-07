@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Manosaba Backgrounds
  * Background definitions for Magical Girl Witch Trials (Manosaba)

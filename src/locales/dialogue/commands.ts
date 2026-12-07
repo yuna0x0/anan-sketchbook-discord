@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Command Localizations
  * Contains command descriptions and option localizations

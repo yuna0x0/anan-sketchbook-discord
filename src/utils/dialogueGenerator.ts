@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Image Generator Utility
  * Generates dialogue images with character sprites, backgrounds, and styled text.

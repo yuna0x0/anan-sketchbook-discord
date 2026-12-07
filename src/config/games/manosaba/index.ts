@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Manosaba Game Definition
  * Magical Girl Witch Trials (Manosaba) by Re,AER LLC./Acacia

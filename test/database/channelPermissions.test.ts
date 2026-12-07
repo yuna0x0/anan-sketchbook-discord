@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Channel Permissions Repository Tests
  * Tests for channel-level permission CRUD operations

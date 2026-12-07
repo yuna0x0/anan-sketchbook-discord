@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Expression Localizations
  * Game-aware expression name lookup; the per-game name tables live in

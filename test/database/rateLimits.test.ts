@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Rate Limits Repository Tests
  * Tests for rate limit settings and usage tracking

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Migration 001: Initial Schema
  * Creates the initial database schema for bot settings and permissions.

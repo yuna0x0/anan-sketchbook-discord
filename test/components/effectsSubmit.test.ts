@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Effects Modal Submit Tests
  * Integration tests for the keep-current semantics and the no-change

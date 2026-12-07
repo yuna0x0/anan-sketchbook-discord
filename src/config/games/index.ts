@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Game Registry
  * Central registry of all games supported by the dialogue system.

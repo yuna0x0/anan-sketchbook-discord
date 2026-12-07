@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Manosaba Characters
  * Character definitions including expressions, theme colors, and localized

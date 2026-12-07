@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Manosaba Game Name Localizations
  * Display name of the game itself, shown as the /dialogue `game` option choice

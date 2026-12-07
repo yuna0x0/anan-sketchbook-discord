@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Command Registration Script
  * Registers all slash commands with Discord's API.

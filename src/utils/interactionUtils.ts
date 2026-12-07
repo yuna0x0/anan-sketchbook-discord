@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 import { MessageFlags } from "discord.js";
 import type {
   ActionRowBuilder,

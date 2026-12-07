@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Adjust Session Store
  * In-memory storage for the generation parameters behind each generated image

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Configuration
  * Game-agnostic dialogue rendering options. Per-game configuration

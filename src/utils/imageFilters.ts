@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Image Filters
  * CPU post-processing filters applied to generated images.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Image Adjustments Tests
  * Tests for the key=value parser, serializer, and sharp-based transforms

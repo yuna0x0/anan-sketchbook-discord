@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Font Configuration Tests
  * Tests for font definitions and path utilities

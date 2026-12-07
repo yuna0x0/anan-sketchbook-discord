@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Localizations Index
  * Re-exports all dialogue-related localization functions and constants

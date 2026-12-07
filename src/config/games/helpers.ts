@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Game Helpers
  * Game-scoped accessors for characters, expressions, name configs, and fonts.

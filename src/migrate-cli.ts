@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Migration CLI Script
  * Provides command-line interface for database migrations.

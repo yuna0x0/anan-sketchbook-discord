@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Sketchbook Generator Tests
  * Smoke tests for font size capping in image generation

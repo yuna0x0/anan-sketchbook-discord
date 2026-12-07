@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Locales Index
  * Re-exports all localization functions and constants from modular files
@@ -94,3 +96,21 @@ export {
   FORMAT_OPTION_DESCRIPTION_LOCALIZATIONS,
   FORMAT_CHOICES,
 } from "./formats.js";
+
+// Re-export /about localizations
+export {
+  ABOUT_COMMAND_DESCRIPTION_LOCALIZATIONS,
+  ABOUT_LABELS,
+  type AboutLabelKey,
+  getAboutLabel,
+} from "./about.js";
+
+// Re-export /donate localizations
+export {
+  DONATE_COMMAND_DESCRIPTION_LOCALIZATIONS,
+  DONATE_LABELS,
+  type DonateLabelKey,
+  DONATE_LINK_LABELS,
+  getDonateLabel,
+  getDonateLinkLabel,
+} from "./donate.js";

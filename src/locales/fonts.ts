@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Font Localizations
  * Shared font name translations used by both sketchbook and dialogue commands

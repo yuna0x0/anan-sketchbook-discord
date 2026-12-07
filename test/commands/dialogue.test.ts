@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Command Tests
  * Asserts the slash command builder shape (game option first and required),

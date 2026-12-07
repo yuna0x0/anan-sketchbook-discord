@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Fonts Configuration
  * Font definitions and utilities shared across sketchbook and dialogue systems

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Command Definition Tests
  * Tests that the slash command surfaces match the intended design:

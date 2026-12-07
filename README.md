@@ -136,9 +136,15 @@ Supports English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), and J
 
 ## License
 
-The code is licensed under the MIT License - see [LICENSE](LICENSE) for details.
+Copyright (C) 2026 yuna0x0
 
-Character designs, sprites, and game-related assets are the property of Re,AER LLC./Acacia (Magical Girl Witch Trials / Manosaba) and are not covered by the MIT License. This Bot is a fan-made project and is not affiliated with or endorsed by Re,AER LLC./Acacia.
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE) for the full text.
+
+If you run a modified version of the bot, the AGPL requires you to offer its source code to the people who use it. The `/about` command links to the source; set `SOURCE_CODE_URL` in `.env` to the repository holding your version.
+
+Versions up to and including v1.3.1 were released under the MIT License. Copies of those versions remain available under the MIT License.
+
+Character designs, sprites, and game-related assets are the property of Re,AER LLC./Acacia (Magical Girl Witch Trials / Manosaba) and are not covered by the AGPL. The bundled fonts in `assets/fonts/` are third-party works distributed under their own licenses and are not covered by the AGPL either. This Bot is a fan-made project and is not affiliated with or endorsed by Re,AER LLC./Acacia.
 
 ## Credits
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Rate Limit Handlers - Rate limit setting and management actions
  *

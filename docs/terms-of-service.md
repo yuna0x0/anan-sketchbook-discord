@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated:** January 26, 2026
+**Last Updated:** December 8, 2026
 
 ## 1. Introduction
 
@@ -15,6 +15,8 @@ The Bot provides the following features:
 - **Sketchbook Image Generation** (`/sketchbook`): Creates custom sketchbook-style images featuring the character Natsume Anan with customizable text, expressions, and user-uploaded images.
 - **Dialogue Image Generation** (`/dialogue`): Generates in-game style dialogue images from Magical Girl Witch Trials (Manosaba) with various characters, expressions, and backgrounds.
 - **Server Settings Management** (`/settings`): Allows server administrators to configure bot behavior, permissions, and rate limits for their server.
+- **About** (`/about`): Shows the Bot's version, author, license, and a link to its source code.
+- **Donate** (`/donate`): Shows links to third-party donation pages. Donations are voluntary, made on those third-party platforms under their own terms, and do not unlock any features of the Bot.
 
 ## 3. Eligibility
 
@@ -40,7 +42,8 @@ When using the Bot, you agree NOT to:
 
 ## 6. Intellectual Property
 
-- The Bot, including its code, design, and original assets, is the property of the Developer.
+- The Bot's source code is copyright the Developer and licensed under the [GNU Affero General Public License v3.0 or later](https://github.com/yuna0x0/anan-sketchbook-discord/blob/main/LICENSE). The source code is available at <https://github.com/yuna0x0/anan-sketchbook-discord>, and the `/about` command links to it.
+- These Terms govern your use of the Bot as a service operated by the Developer. They do not limit the rights the GNU Affero General Public License grants you for the source code, including the rights to study, modify, and run your own copy.
 - Character designs, sprites, and game-related assets are the property of Re,AER LLC./Acacia (Magical Girl Witch Trials / Manosaba).
 - This Bot is a fan-made project and is not affiliated with or endorsed by Re,AER LLC./Acacia.
 

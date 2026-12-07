@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Character Search Tests
  * Tests for autocomplete suggestions and the hidden-character reveal rules

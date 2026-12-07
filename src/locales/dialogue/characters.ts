@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Character Localizations
  * Game-aware character name lookup; the per-game name tables live in

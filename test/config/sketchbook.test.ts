@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Sketchbook Configuration Tests
  * Tests for emotion types, config values, and asset path utilities

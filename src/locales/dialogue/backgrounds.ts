@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Background Localizations
  * Game-aware background name lookup; the per-game name tables live in

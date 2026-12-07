@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Command Permissions Repository
  * Handles CRUD operations for command-level permissions.

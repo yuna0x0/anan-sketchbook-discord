@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Emoji Renderer Tests
  * Tests for emoji detection, parsing, and URL generation utilities

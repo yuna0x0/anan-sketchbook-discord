@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Settings Localizations Index
  * Re-exports all settings-related localization functions and constants

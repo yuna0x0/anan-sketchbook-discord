@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Image Message Action Row
  * Builds the [Adjust] [Effects] [🗑️] button row attached to generated image

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Image Message Action Handlers
  * Handles Adjust/Effects button clicks on generated image messages by opening

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Interaction Utils Tests
  * Tests for editReplyWithFiles fallback behavior on Missing Permissions

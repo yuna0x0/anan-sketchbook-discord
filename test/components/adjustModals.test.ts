@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Adjust/Effects Modal Builder Tests
  * Validates the modal structures built from stored sessions, including the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Game Localizations
  * Game display-name lookup for the /dialogue `game` option and messages

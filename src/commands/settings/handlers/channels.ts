@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Default Permissions Handlers - Default channel and role permission actions
  *

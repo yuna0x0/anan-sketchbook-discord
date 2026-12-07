@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Key=Value Parser
  * Shared parsing for the compact "key=value key=value" syntax used by the

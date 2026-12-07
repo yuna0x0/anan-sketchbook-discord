@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Database Module
  * Handles SQLite database connection and initialization using node:sqlite.

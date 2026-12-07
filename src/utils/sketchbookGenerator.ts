@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Sketchbook Image Generator Utility
  * Generates sketchbook images with text and/or images drawn on them.

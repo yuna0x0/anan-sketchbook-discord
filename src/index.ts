@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Manosaba Discord Bot
  * Main entry point for the Discord user application.
@@ -179,6 +181,11 @@ function isPermissionCheckChannel(channel: unknown): channel is {
   return typeof ch.id === "string" && typeof ch.isThread === "function";
 }
 
+// Commands that bypass the per-guild permission checks and rate limits.
+// /settings has its own checks; /about and /donate only send an ephemeral
+// reply, and /about is the source code offer, which settings must not block.
+const PERMISSION_EXEMPT_COMMANDS = new Set(["settings", "about", "donate"]);
+
 /**
  * Handle chat input command interactions
  */
@@ -199,8 +206,8 @@ async function handleChatInputCommand(
   const locale = interaction.locale || Locale.EnglishUS;
 
   try {
-    // Check permissions before executing command (skip for settings command as it has its own checks)
-    if (commandName !== "settings") {
+    // Check permissions before executing command (see PERMISSION_EXEMPT_COMMANDS)
+    if (!PERMISSION_EXEMPT_COMMANDS.has(commandName)) {
       const guildId = interaction.guildId;
       const channel = isPermissionCheckChannel(interaction.channel)
         ? interaction.channel

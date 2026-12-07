@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Adjust Session Store Tests
  * Tests for TTL expiry, sliding refresh, and LRU eviction behavior

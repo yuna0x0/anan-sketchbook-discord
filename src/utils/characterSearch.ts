@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Character Search
  * Autocomplete suggestions for the /dialogue character option, with

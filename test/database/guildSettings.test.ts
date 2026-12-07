@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Guild Settings Repository Tests
  * Tests for guild-level settings CRUD operations

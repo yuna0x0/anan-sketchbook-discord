@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Game Asset Path Utilities
  * Builds paths to per-game dialogue assets under assets/games/<gameId>/dialogue/

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Adjust / Effects UI Localizations
  * Labels for the message action buttons, the Adjust/Effects modals, and the

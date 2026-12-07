@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 /**
  * Dialogue Choice Localizations
  * Contains language and stretch mode choice localizations for the dialogue command
