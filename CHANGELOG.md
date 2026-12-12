@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.1] - 2026-12-12
+
+### Added
+- `.github/FUNDING.yml` with the donation links, shown as the Sponsor button on GitHub.
+
+### Changed
+- `/donate` now lists Ko-fi, GitHub Sponsors, and Roblox. The Stripe donation page link was replaced by Ko-fi, and the Patreon link was removed.
+
+### Removed
+- The Codeberg mirror of the repository and its GitHub Actions workflow. GitHub is the only remote.
+
 ## [1.5.0] - 2026-12-08
 
 ### Added
