@@ -45,7 +45,7 @@ export const data = new SlashCommandBuilder()
     InteractionContextType.PrivateChannel,
   ]);
 
-/** Link text without the scheme, e.g. "yuna.tw/donate" */
+/** Link text without the scheme, e.g. "ko-fi.com/yuna0x0" */
 function displayUrl(url: string): string {
   return url.replace(/^https?:\/\/(www\.)?/, "");
 }

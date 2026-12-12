@@ -19,9 +19,8 @@ import { commands } from "../../src/commands/index.js";
 import { DONATE_LINKS } from "../../src/config/donate.js";
 
 const EXPECTED_URLS = [
-  "https://yuna.tw/donate",
+  "https://ko-fi.com/yuna0x0",
   "https://github.com/sponsors/yuna0x0",
-  "https://www.patreon.com/c/yuna0x0",
   "https://www.roblox.com/games/96157647293005",
 ];
 
@@ -44,7 +43,7 @@ describe("donate command definition", () => {
 });
 
 describe("donate links", () => {
-  it("should list the four donation links in order", () => {
+  it("should list the three donation links in order", () => {
     assert.deepEqual(
       DONATE_LINKS.map((link) => link.url),
       EXPECTED_URLS,

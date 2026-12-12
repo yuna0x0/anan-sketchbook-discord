@@ -3,10 +3,10 @@
 /**
  * Donation Links
  * Shown by the /donate command, in this order, as embed fields and
- * link buttons.
+ * link buttons. .github/FUNDING.yml lists the same links.
  */
 
-export type DonateLinkId = "website" | "githubSponsors" | "patreon" | "roblox";
+export type DonateLinkId = "kofi" | "githubSponsors" | "roblox";
 
 export interface DonateLink {
   id: DonateLinkId;
@@ -14,12 +14,11 @@ export interface DonateLink {
 }
 
 export const DONATE_LINKS: readonly DonateLink[] = [
-  { id: "website", url: "https://yuna.tw/donate" },
+  { id: "kofi", url: "https://ko-fi.com/yuna0x0" },
   {
     id: "githubSponsors",
     url: "https://github.com/sponsors/yuna0x0",
   },
-  { id: "patreon", url: "https://www.patreon.com/c/yuna0x0" },
   {
     id: "roblox",
     url: "https://www.roblox.com/games/96157647293005",

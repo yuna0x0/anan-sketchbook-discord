@@ -57,13 +57,13 @@ export const DONATE_LABELS = {
 export type DonateLabelKey = keyof typeof DONATE_LABELS;
 
 export const DONATE_LINK_LABELS: Record<DonateLinkId, LocaleRecord> = {
-  website: {
-    [Locale.EnglishUS]: "Donate (Stripe)",
-    [Locale.EnglishGB]: "Donate (Stripe)",
-    [Locale.ChineseTW]: "贊助（Stripe）",
-    [Locale.ChineseCN]: "赞助（Stripe）",
-    [Locale.Japanese]: "寄付（Stripe）",
-    [Locale.Korean]: "후원 (Stripe)",
+  kofi: {
+    [Locale.EnglishUS]: "Ko-fi",
+    [Locale.EnglishGB]: "Ko-fi",
+    [Locale.ChineseTW]: "Ko-fi",
+    [Locale.ChineseCN]: "Ko-fi",
+    [Locale.Japanese]: "Ko-fi",
+    [Locale.Korean]: "Ko-fi",
   },
   githubSponsors: {
     [Locale.EnglishUS]: "GitHub Sponsors",
@@ -72,14 +72,6 @@ export const DONATE_LINK_LABELS: Record<DonateLinkId, LocaleRecord> = {
     [Locale.ChineseCN]: "GitHub Sponsors",
     [Locale.Japanese]: "GitHub Sponsors",
     [Locale.Korean]: "GitHub Sponsors",
-  },
-  patreon: {
-    [Locale.EnglishUS]: "Patreon",
-    [Locale.EnglishGB]: "Patreon",
-    [Locale.ChineseTW]: "Patreon",
-    [Locale.ChineseCN]: "Patreon",
-    [Locale.Japanese]: "Patreon",
-    [Locale.Korean]: "Patreon",
   },
   roblox: {
     [Locale.EnglishUS]: "Roblox (Tip Jar)",
