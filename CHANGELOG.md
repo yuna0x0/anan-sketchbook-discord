@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.1] - 2026-12-26
+
+### Fixed
+- Silent channel posts from `/sketchbook` and `/dialogue` now keep the original command reply so moderators can see who ran the command. The image replaces a brief progress message in the channel.
+
+### Upgrading
+Deploy the updated bot. If you already registered the v1.6.0 commands, no re-registration is needed. This fix applies to new posts only.
+
 ## [1.6.0] - 2026-12-26
 
 ### Added
@@ -119,6 +127,7 @@ After updating the bot, re-register the commands with `pnpm register` or `docker
 ### Security
 - Uploaded images are validated and capped by size and resolution to prevent memory-exhaustion and decompression-bomb attacks. Limits are configurable via `MAX_IMAGE_UPLOAD_MB` and `MAX_IMAGE_PIXELS_MP`.
 
+[1.6.1]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/yuna0x0/anan-sketchbook-discord/compare/v1.4.1...v1.5.0

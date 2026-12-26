@@ -83,17 +83,18 @@ describe("sendImageReply", () => {
     assert.equal(reply.mock.callCount(), 0);
   });
 
-  it("should post a silent image with buttons and remove the localized progress reply", async () => {
+  it("should keep the original silent command reply and replace its progress text with the image", async () => {
     const { interaction, reply, deferReply, editReply, followUp, deleteReply } =
       createMockInteraction({ silent: true }, Locale.ChineseTW);
-    const message = { id: "image" };
-    followUp.mock.mockImplementation(async () => message);
+    const message = { id: "original" };
+    editReply.mock.mockImplementation(async () => message);
 
     const options = await prepareImageReply(interaction);
     assert.equal(deferReply.mock.callCount(), 0);
+    assert.equal(reply.mock.callCount(), 1);
     assert.deepEqual(reply.mock.calls[0].arguments[0], {
       content: getResponseMessage("generating", Locale.ChineseTW),
-      flags: MessageFlags.Ephemeral,
+      flags: MessageFlags.SuppressNotifications,
     });
     const result = await sendImageReply(
       interaction,
@@ -102,20 +103,20 @@ describe("sendImageReply", () => {
       fakeComponents,
     );
     assert.equal(result, message);
-    assert.equal(editReply.mock.callCount(), 0);
-    assert.equal(followUp.mock.callCount(), 1);
-    assert.deepEqual(followUp.mock.calls[0].arguments[0], {
+    assert.equal(editReply.mock.callCount(), 1);
+    assert.deepEqual(editReply.mock.calls[0].arguments[0], {
+      content: null,
       files: fakeFiles,
       components: fakeComponents,
-      flags: MessageFlags.SuppressNotifications,
     });
-    assert.equal(deleteReply.mock.callCount(), 1);
+    assert.equal(followUp.mock.callCount(), 0);
+    assert.equal(deleteReply.mock.callCount(), 0);
   });
 
   it("should keep the permission fallback silent and private without buttons", async () => {
-    const { interaction, followUp, deleteReply } =
+    const { interaction, editReply, followUp, deleteReply } =
       createMockInteraction({ silent: true });
-    followUp.mock.mockImplementationOnce(async () => {
+    editReply.mock.mockImplementationOnce(async () => {
       throw createDiscordAPIError(RESTJSONErrorCodes.MissingPermissions);
     });
 
@@ -128,7 +129,8 @@ describe("sendImageReply", () => {
     );
     assert.equal(result, null);
     assert.equal(deleteReply.mock.callCount(), 1);
-    assert.deepEqual(followUp.mock.calls[1].arguments[0], {
+    assert.equal(followUp.mock.callCount(), 1);
+    assert.deepEqual(followUp.mock.calls[0].arguments[0], {
       content: getResponseMessage("missingPermissions", Locale.EnglishUS),
       files: fakeFiles,
       flags: [MessageFlags.Ephemeral, MessageFlags.SuppressNotifications],

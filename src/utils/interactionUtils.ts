@@ -30,13 +30,12 @@ export async function prepareImageReply(
     : null;
   const locale = resolveLocale(userLocale, guildLanguage, !sendToDM);
 
-  // Discord only accepts SuppressNotifications on message creation. A first
-  // follow-up after a defer can edit the deferred message, so acknowledge
-  // silent channel posts with a private reply before sending the image.
+  // Set SuppressNotifications when creating the original response. Editing
+  // that message in place keeps Discord's command and invoker attribution.
   if (silent && !sendToDM) {
     await interaction.reply({
-      content: getResponseMessage("generating", userLocale),
-      flags: MessageFlags.Ephemeral,
+      content: getResponseMessage("generating", locale),
+      flags: MessageFlags.SuppressNotifications,
     });
   } else {
     await interaction.deferReply({
@@ -105,14 +104,9 @@ export async function sendImageReply(
   }
 
   try {
-    if (!silent) return await interaction.editReply(payload);
-
-    const message = await interaction.followUp({
-      ...payload,
-      flags: MessageFlags.SuppressNotifications,
-    });
-    await deleteProgressReply(interaction);
-    return message;
+    return await interaction.editReply(
+      silent ? { ...payload, content: null } : payload,
+    );
   } catch (error) {
     if (
       !(error instanceof DiscordAPIError) ||
