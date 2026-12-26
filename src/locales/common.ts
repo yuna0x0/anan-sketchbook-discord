@@ -1,13 +1,21 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 /**
- * Common Response Messages
- * Shared messages used across multiple commands
+ * Shared option descriptions and response messages
  */
 
 import { Locale } from "discord.js";
 import { LocaleRecord, getLocalized } from "./types.js";
 import type { ImageFetchError } from "../utils/imageUtils.js";
+
+export const SILENT_OPTION_DESCRIPTION_LOCALIZATIONS = {
+  [Locale.EnglishUS]: "Send the image without push or desktop notifications",
+  [Locale.EnglishGB]: "Send the image without push or desktop notifications",
+  [Locale.ChineseTW]: "傳送圖片時不觸發推播或桌面通知",
+  [Locale.ChineseCN]: "发送图片时不触发推送或桌面通知",
+  [Locale.Japanese]: "プッシュ通知やデスクトップ通知なしで画像を送信する",
+  [Locale.Korean]: "푸시 알림과 데스크톱 알림 없이 이미지 보내기",
+} satisfies Required<LocaleRecord>;
 
 // =============================================================================
 // Common Response Messages

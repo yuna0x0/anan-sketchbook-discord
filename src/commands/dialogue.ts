@@ -12,7 +12,6 @@
 
 import {
   SlashCommandBuilder,
-  MessageFlags,
   ApplicationIntegrationType,
   InteractionContextType,
   Locale,
@@ -22,8 +21,9 @@ import type {
   AutocompleteInteraction,
 } from "discord.js";
 import {
-  editReplyWithFiles,
+  prepareImageReply,
   replyWithEphemeralError,
+  sendImageReply,
 } from "../utils/interactionUtils.js";
 import type { NameConfigLocale } from "../config/games/types.js";
 import {
@@ -67,9 +67,8 @@ import {
   EXPRESSION_DISPLAY_NAME_LOCALIZATIONS,
   FORMAT_OPTION_DESCRIPTION_LOCALIZATIONS,
   FORMAT_CHOICES,
-  resolveLocale,
+  SILENT_OPTION_DESCRIPTION_LOCALIZATIONS,
 } from "../locales/index.js";
-import { getGuildDefaultLanguage } from "../database/repositories/guildSettings.js";
 
 // Build game choices with localizations (use EnglishUS as default name).
 // Games are static choices rather than autocomplete: only a handful will ever
@@ -176,6 +175,13 @@ export const data = new SlashCommandBuilder()
       .setName("dm")
       .setDescription(DIALOGUE_OPTION_LOCALIZATIONS.dm[Locale.EnglishUS]!)
       .setDescriptionLocalizations(DIALOGUE_OPTION_LOCALIZATIONS.dm)
+      .setRequired(false),
+  )
+  .addBooleanOption((option) =>
+    option
+      .setName("silent")
+      .setDescription(SILENT_OPTION_DESCRIPTION_LOCALIZATIONS[Locale.EnglishUS])
+      .setDescriptionLocalizations(SILENT_OPTION_DESCRIPTION_LOCALIZATIONS)
       .setRequired(false),
   )
   .addStringOption((option) =>
@@ -331,23 +337,8 @@ export async function autocomplete(
 export async function execute(
   interaction: ChatInputCommandInteraction,
 ): Promise<void> {
-  // Defer reply since image generation may take a moment
-  const sendToDM = interaction.options.getBoolean("dm") ?? false;
-
-  // Get the effective locale for responses
-  // For public messages in guilds, use the guild's default language if set
-  const isPublic = !sendToDM;
-  const guildDefaultLanguage = interaction.guildId
-    ? getGuildDefaultLanguage(interaction.guildId)
-    : null;
-  const locale = resolveLocale(
-    interaction.locale || Locale.EnglishUS,
-    guildDefaultLanguage,
-    isPublic,
-  );
-  await interaction.deferReply({
-    flags: sendToDM ? MessageFlags.Ephemeral : undefined,
-  });
+  const reply = await prepareImageReply(interaction);
+  const { locale } = reply;
 
   try {
     // Resolve the selected game (choices constrain values from normal
@@ -519,44 +510,18 @@ export async function execute(
       interaction.locale,
     );
 
-    // Send the result and remember the parameters for the Adjust/Effects flow
-    if (sendToDM) {
-      try {
-        // Send to DM
-        const dmChannel = await interaction.user.createDM();
-        const message = await dmChannel.send({
-          files: [attachment],
-          components: [actionsRow],
-        });
-        adjustSessions.set(message.id, {
-          userId: interaction.user.id,
-          params,
-          imageBuffer: customBackgroundBuffer,
-        });
-        await interaction.editReply({
-          content: getResponseMessage("dmSent", locale),
-        });
-      } catch {
-        // Failed to send DM (user might have DMs disabled)
-        await interaction.editReply({
-          content: getResponseMessage("dmFailed", locale),
-        });
-      }
-    } else {
-      // Send to channel, falling back to ephemeral if missing permissions
-      const message = await editReplyWithFiles(
-        interaction,
-        [attachment],
-        locale,
-        [actionsRow],
-      );
-      if (message) {
-        adjustSessions.set(message.id, {
-          userId: interaction.user.id,
-          params,
-          imageBuffer: customBackgroundBuffer,
-        });
-      }
+    const message = await sendImageReply(
+      interaction,
+      reply,
+      [attachment],
+      [actionsRow],
+    );
+    if (message) {
+      adjustSessions.set(message.id, {
+        userId: interaction.user.id,
+        params,
+        imageBuffer: customBackgroundBuffer,
+      });
     }
   } catch (error) {
     console.error("Error generating dialogue image:", error);

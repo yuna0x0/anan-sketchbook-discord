@@ -51,6 +51,7 @@ Every image comes with three buttons. Adjust and Effects can be used by the pers
 ### Other options
 
 - `dm`: send the image to your DMs
+- `silent:True` sends the image to a channel or DM without push or desktop notifications. Silent delivery is off by default.
 - `spoiler`: mark the image as a spoiler
 - `format`: WebP (default), PNG, or JPEG. PNG suits platforms with partial WebP support; Telegram, for example, shows WebP images as stickers.
 - `custom_background` (`/dialogue`): upload your own background
@@ -84,7 +85,7 @@ Optional settings, such as the image upload limits (8 MB and 16 megapixels by de
 
 ### Running
 
-Register commands with Discord:
+Register commands with Discord on first setup and whenever commands or their options change.
 
 ```bash
 pnpm register

@@ -9,9 +9,19 @@
 
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
+import { ApplicationCommandOptionType } from "discord.js";
 
 import { data as sketchbookData } from "../../src/commands/sketchbook.js";
 import { data as dialogueData } from "../../src/commands/dialogue.js";
+
+for (const command of [sketchbookData, dialogueData]) {
+  const json = command.toJSON();
+  it(`/${json.name} should offer silent as an optional boolean`, () => {
+    const silent = json.options?.find((option) => option.name === "silent");
+    assert.equal(silent?.type, ApplicationCommandOptionType.Boolean);
+    assert.equal(silent?.required, false);
+  });
+}
 
 describe("sketchbook command definition", () => {
   const json = sketchbookData.toJSON();
@@ -27,6 +37,7 @@ describe("sketchbook command definition", () => {
       "image",
       "expression",
       "dm",
+      "silent",
       "spoiler",
       "format",
     ]);
@@ -82,6 +93,7 @@ describe("dialogue command definition", () => {
       "background",
       "custom_background",
       "dm",
+      "silent",
       "language",
       "spoiler",
       "format",

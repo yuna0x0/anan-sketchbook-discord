@@ -21,6 +21,7 @@ export {
 
 // Re-export common messages
 export {
+  SILENT_OPTION_DESCRIPTION_LOCALIZATIONS,
   RESPONSE_MESSAGES,
   getResponseMessage,
   IMAGE_FORMAT_ERROR_MESSAGES,

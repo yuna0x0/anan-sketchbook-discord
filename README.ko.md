@@ -55,6 +55,7 @@
 ### 기타 옵션
 
 - `dm`: 이미지를 DM으로 보내기
+- `silent:True`로 설정하면 푸시 알림과 데스크톱 알림 없이 이미지를 보내요. 채널과 DM에서 모두 쓸 수 있고 기본적으로 꺼져 있어요.
 - `spoiler`: 이미지를 스포일러로 표시
 - `format`: WebP(기본값), PNG, JPEG. WebP 지원이 불완전한 플랫폼에서는 PNG가 알맞아요(예를 들어 Telegram은 WebP 이미지를 스티커로 표시해요).
 - `custom_background`(`/dialogue`): 직접 고른 배경 업로드
@@ -88,7 +89,7 @@ APPLICATION_ID=your_application_id
 
 ### 실행
 
-Discord에 명령어를 등록해요:
+처음 설정할 때와 명령어나 옵션이 바뀔 때마다 Discord에 명령어를 등록해요.
 
 ```bash
 pnpm register

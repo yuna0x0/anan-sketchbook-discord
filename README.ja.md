@@ -55,6 +55,7 @@
 ### その他のオプション
 
 - `dm`：画像を DM に送信
+- `silent:True` を指定すると、プッシュ通知やデスクトップ通知を出さずに画像を送信します。チャンネルと DM の両方で使えます。デフォルトはオフです。
 - `spoiler`：画像をネタバレとしてマーク
 - `format`：WebP（デフォルト）、PNG、JPEG。WebP の扱いが不完全なプラットフォームでは PNG が適しています（例：Telegram は WebP をステッカーとして表示します）。
 - `custom_background`（`/dialogue`）：独自の背景をアップロード
@@ -88,7 +89,7 @@ APPLICATION_ID=your_application_id
 
 ### 起動
 
-Discord にコマンドを登録します：
+初回セットアップ時と、コマンドやオプションに変更があったときに、Discord にコマンドを登録します。
 
 ```bash
 pnpm register

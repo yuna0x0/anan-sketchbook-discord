@@ -55,6 +55,7 @@
 ### 其他選項
 
 - `dm`：將圖片傳送到你的私訊
+- `silent:True` 會讓機器人靜音傳送圖片，不會觸發推播或桌面通知。頻道和私訊都適用，預設不啟用。
 - `spoiler`：將圖片標記為劇透
 - `format`：WebP（預設）、PNG 或 JPEG。在對 WebP 支援不完整的平台上建議使用 PNG（例如 Telegram 會將 WebP 顯示為貼圖）。
 - `custom_background`（`/dialogue`）：上傳自訂背景
@@ -88,7 +89,7 @@ APPLICATION_ID=your_application_id
 
 ### 執行
 
-向 Discord 註冊指令：
+首次設定或變更指令、選項後，請向 Discord 註冊指令。
 
 ```bash
 pnpm register

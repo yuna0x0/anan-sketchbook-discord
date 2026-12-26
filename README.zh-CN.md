@@ -55,6 +55,7 @@
 ### 其他选项
 
 - `dm`：将图片发送到你的私信
+- `silent:True` 会让机器人静音发送图片，不会触发推送或桌面通知。频道和私信均适用，默认不启用。
 - `spoiler`：将图片标记为剧透
 - `format`：WebP（默认）、PNG 或 JPEG。在对 WebP 支持不完整的平台上建议使用 PNG（例如 Telegram 会将 WebP 显示为贴纸）。
 - `custom_background`（`/dialogue`）：上传自定义背景
@@ -88,7 +89,7 @@ APPLICATION_ID=your_application_id
 
 ### 运行
 
-向 Discord 注册命令：
+首次设置或更改命令、选项后，请向 Discord 注册命令。
 
 ```bash
 pnpm register

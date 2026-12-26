@@ -13,15 +13,15 @@
 
 import {
   SlashCommandBuilder,
-  MessageFlags,
   ApplicationIntegrationType,
   InteractionContextType,
   Locale,
 } from "discord.js";
 import type { ChatInputCommandInteraction } from "discord.js";
 import {
-  editReplyWithFiles,
+  prepareImageReply,
   replyWithEphemeralError,
+  sendImageReply,
 } from "../utils/interactionUtils.js";
 import {
   EmotionTypeValue,
@@ -49,9 +49,8 @@ import {
   FORMAT_CHOICES,
   getResponseMessage,
   getSketchbookMessage,
-  resolveLocale,
+  SILENT_OPTION_DESCRIPTION_LOCALIZATIONS,
 } from "../locales/index.js";
-import { getGuildDefaultLanguage } from "../database/repositories/guildSettings.js";
 
 // Build expression choices with localizations
 const expressionChoices = Object.values(ExpressionOption).map((value) => ({
@@ -110,6 +109,13 @@ export const data = new SlashCommandBuilder()
   )
   .addBooleanOption((option) =>
     option
+      .setName("silent")
+      .setDescription(SILENT_OPTION_DESCRIPTION_LOCALIZATIONS[Locale.EnglishUS])
+      .setDescriptionLocalizations(SILENT_OPTION_DESCRIPTION_LOCALIZATIONS)
+      .setRequired(false),
+  )
+  .addBooleanOption((option) =>
+    option
       .setName("spoiler")
       .setDescription(
         OPTION_DESCRIPTION_LOCALIZATIONS.spoiler[Locale.EnglishUS]!,
@@ -134,23 +140,8 @@ export const data = new SlashCommandBuilder()
 export async function execute(
   interaction: ChatInputCommandInteraction,
 ): Promise<void> {
-  // Defer reply since image generation may take a moment
-  const sendToDM = interaction.options.getBoolean("dm") ?? false;
-
-  // Get the effective locale for responses
-  // For public messages in guilds, use the guild's default language if set
-  const isPublic = !sendToDM;
-  const guildDefaultLanguage = interaction.guildId
-    ? getGuildDefaultLanguage(interaction.guildId)
-    : null;
-  const locale = resolveLocale(
-    interaction.locale || Locale.EnglishUS,
-    guildDefaultLanguage,
-    isPublic,
-  );
-  await interaction.deferReply({
-    flags: sendToDM ? MessageFlags.Ephemeral : undefined,
-  });
+  const reply = await prepareImageReply(interaction);
+  const { locale } = reply;
 
   try {
     // Get command options
@@ -212,44 +203,18 @@ export async function execute(
       interaction.locale,
     );
 
-    // Send the result and remember the parameters for the Adjust/Effects flow
-    if (sendToDM) {
-      try {
-        // Send to DM
-        const dmChannel = await interaction.user.createDM();
-        const message = await dmChannel.send({
-          files: [attachment],
-          components: [actionsRow],
-        });
-        adjustSessions.set(message.id, {
-          userId: interaction.user.id,
-          params,
-          imageBuffer: contentImageBuffer,
-        });
-        await interaction.editReply({
-          content: getResponseMessage("dmSent", locale),
-        });
-      } catch {
-        // Failed to send DM (user might have DMs disabled)
-        await interaction.editReply({
-          content: getResponseMessage("dmFailed", locale),
-        });
-      }
-    } else {
-      // Send to channel, falling back to ephemeral if missing permissions
-      const message = await editReplyWithFiles(
-        interaction,
-        [attachment],
-        locale,
-        [actionsRow],
-      );
-      if (message) {
-        adjustSessions.set(message.id, {
-          userId: interaction.user.id,
-          params,
-          imageBuffer: contentImageBuffer,
-        });
-      }
+    const message = await sendImageReply(
+      interaction,
+      reply,
+      [attachment],
+      [actionsRow],
+    );
+    if (message) {
+      adjustSessions.set(message.id, {
+        userId: interaction.user.id,
+        params,
+        imageBuffer: contentImageBuffer,
+      });
     }
   } catch (error) {
     console.error("Error generating sketchbook image:", error);
